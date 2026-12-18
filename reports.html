@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Reports — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Your check history and reports.">
+<link rel="canonical" href="https://checker.camillodantas.com/reports.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0c1011"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head><body><script type="module">
+import {shell,history,esc,historyRows,bindHistoryRows} from './app.js';
+const p=shell('Reports','Workspace','Every check you run, scored separately with confidence. Copy a report or re-run to verify your delta.');
+const h=history();
+p.innerHTML=h.length?historyRows(h)+`<div class="card"><h2>Export</h2><p class="sub">Tap a check to re-run it. Or take the data with you:</p><div class="row"><button id="csv">Download CSV</button><button class="ghost" data-copy="${'${h.map(x=>x.host+' '+x.grade+' '+x.overall+'/100').join(' · ')}'}">Copy summary</button></div></div>`:historyRows(h);
+bindHistoryRows(p);
+p.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>navigator.clipboard?.writeText(b.dataset.copy));const b=p.querySelector('#csv');if(b)b.onclick=()=>{const csv='host,grade,overall,readability,crawler,citation,confidence,at\n'+h.map(x=>[x.host,x.grade,x.overall,x.readability,x.crawler,x.citation,x.confidence,x.at].join(',')).join('\n');
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='ai-visibility-reports.csv';a.click()};
+</script></body></html>

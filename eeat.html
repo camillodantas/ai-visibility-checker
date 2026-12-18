@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>E-E-A-T — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Site and author verifiability.">
+<link rel="canonical" href="https://checker.camillodantas.com/eeat.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,checkForm,resultCards,metric,esc} from './app.js';
+const p=shell('E-E-A-T','Tools','Open Citation Share method: Site E-E-A-T and Author E-E-A-T, scored separately. Unknown is excluded, never counted as failure. This measures verifiability — not truth or guaranteed citation.');
+checkForm(p,(r,out)=>{out.innerHTML=resultCards(r)+(r.eeat?`<div class="grid">${metric(r.eeat.siteEEAT,'Site E-E-A-T')}${metric(r.eeat.authorEEAT,'Author E-E-A-T')}${metric(r.eeat.veracityWeight,'Verifiability Weight')}${metric(r.eeat.forgeryRisk,'Low-verifiability pattern')}</div><p class="sub">${esc(r.eeat.honesty)}</p>`:'')});
+</script></body></html>

@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>Sign in — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Open your workspace.">
+<link rel="canonical" href="https://checker.camillodantas.com/login.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,user,esc} from './app.js';
+const p=shell('Sign in','Account','Beta workspace lives on this device, so there is no password to enter here. Server sign-in (magic link + Google) is planned — we will never ask for a password in chat or email.');
+const u=user();
+p.innerHTML=u?`<div class="card"><h2>Welcome back, ${esc(u.name)}</h2><p class="sub">${esc(u.email)} · Free beta workspace on this device.</p><a class="btn" href="dashboard.html">Open dashboard</a></div>`
+:`<div class="card"><h2>No workspace on this device yet</h2><p class="sub">Create one free in 30 seconds, or just run a check with no account at all.</p><a class="btn" href="signup.html">Create free workspace</a> <a class="btn ghost" href="index.html">Check without account</a></div>`;
+</script></body></html>

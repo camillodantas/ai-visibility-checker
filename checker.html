@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI Checker — AI Visibility Checker by Camillo Dantas</title><meta name="description" content="Check whether AI crawlers can read your site, with evidence and fix-first.">
+<link rel="canonical" href="https://checker.camillodantas.com/checker.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0c1011"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="modulepreload" href="app.js"><link rel="modulepreload" href="saas-core.js"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head><body><script type="module">
+import {shell,checkForm,resultCards} from './app.js';
+const p=shell('AI Checker','Analyze & fix','Paste a public site. Real check, separated scores, evidence, fix first.');
+checkForm(p,(r,out)=>{out.innerHTML=resultCards(r)});
+</script></body></html>

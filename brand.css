@@ -1,0 +1,205 @@
+/* Camillo Dantas — tema SaaS ds-v4 (canonical 17/12/2026)
+   Fonte: ~/workspace/inteligencia-central/IDENTIDADE-MARCA-CANONICA.md
+   Grafite + ciano contido, traço fino, muito ar. Sem glow, sem gradiente genérico. */
+:root{
+ --night:#0a0f14;--ground:#0c1011;--surface:#111a22;--raised:#15212b;--terminal:#080b0c;
+ --line:rgba(159,211,222,.14);--line-strong:rgba(159,211,222,.28);
+ --ink:#f5f7f8;--soft:#c3c9cf;--muted:#8d97a1;
+ --signal:#00cfff;--signal-text:#33d9ff;--on-signal:#04161b;
+ --petrol:#2e7fa0;--petrol-text:#5fafce;--copper:#d9825b;--warn:#ffbd2e;
+ --r-sm:6px;--r-md:12px;--r-lg:18px;--r-pill:999px;
+ --shadow:0 12px 40px rgba(0,0,0,.32);
+ --ease:cubic-bezier(.2,.7,.2,1);--dur:.2s;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);
+ font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+ font-size:1.0625rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--signal-text)}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:2px}
+::selection{background:var(--signal);color:var(--on-signal)}
+.mono{font-family:"Fira Code",ui-monospace,monospace}
+/* eyebrow: label mono com traço ciano antes */
+.eyebrow{font-family:"Fira Code",ui-monospace,monospace;font-size:.75rem;font-weight:500;
+ letter-spacing:.14em;text-transform:uppercase;color:var(--petrol-text);
+ display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--signal);flex:none}
+h1{font-size:clamp(2rem,4.5vw,3rem);font-weight:600;letter-spacing:-.025em;line-height:1.08;margin:0 0 14px}
+h1 .hl,h2 .hl{color:var(--signal)}
+h2{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:600;letter-spacing:-.025em;line-height:1.15;margin:0 0 10px}
+h3{font-size:1.1rem;font-weight:600;margin:0 0 8px}
+.sub{color:var(--soft);line-height:1.7;max-width:64ch;margin:0}
+small{color:var(--muted)}
+/* botões ds-v4: Poppins 600, sem uppercase, raio 6, hover transparente */
+button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ min-height:46px;padding:.8rem 1.5rem;border-radius:var(--r-sm);border:1px solid transparent;
+ background:var(--signal);color:var(--on-signal);font:600 .9375rem Poppins,sans-serif;
+ cursor:pointer;text-decoration:none;transition:background var(--dur) var(--ease),color var(--dur) var(--ease),border-color var(--dur) var(--ease)}
+button:hover,.btn:hover{background:transparent;color:var(--signal);border-color:var(--signal)}
+button:disabled{opacity:.55;cursor:wait}
+.btn.ghost,button.ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
+.btn.ghost:hover,button.ghost:hover{color:var(--signal);border-color:var(--signal)}
+.chip{background:transparent;color:var(--soft);border:1px solid var(--line-strong);
+ min-height:38px;padding:.45rem 1rem;border-radius:var(--r-pill);font-weight:500;font-size:.88rem}
+.chip:hover{color:var(--signal);border-color:var(--signal)}
+/* formulários */
+input,textarea,select{padding:13px 14px;border:1px solid var(--line-strong);border-radius:var(--r-sm);
+ font:inherit;background:var(--terminal);color:var(--ink);width:100%}
+input::placeholder,textarea::placeholder{color:var(--muted)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--signal);outline-offset:1px;border-color:transparent}
+label{display:block;color:var(--soft);font-weight:500;font-size:.95rem;margin:14px 0 6px}
+label input,label textarea,label select{margin-top:6px}
+form.inline{display:flex;gap:10px;flex-wrap:wrap}
+form.inline input{flex:1;min-width:230px;width:auto}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+/* superfícies */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);
+ padding:clamp(20px,3vw,32px);margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:16px 0}
+.metric{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:18px}
+.metric b{font-size:2rem;font-weight:600;letter-spacing:-.02em;display:block;line-height:1.1;
+ font-variant-numeric:tabular-nums}
+.metric span{color:var(--muted);font-size:.88rem}
+.bar{height:6px;background:var(--terminal);border-radius:99px;margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--signal);border-radius:99px}
+.grade{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;
+ border-radius:var(--r-md);font-size:2rem;font-weight:700;background:var(--signal);color:var(--on-signal)}
+.head{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--petrol-text);font-family:"Fira Code",monospace;font-size:.72rem;
+ letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+td{color:var(--soft)}td b{color:var(--ink)}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:3px 12px;border-radius:var(--r-pill);
+ border:1px solid var(--line-strong);color:var(--soft);
+ font-family:"Fira Code",monospace;font-size:.75rem;font-weight:500}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--signal)}
+.badge.planned::before{background:var(--warn)}
+.ok{color:var(--petrol-text)}.bad{color:var(--copper)}.warn{color:var(--warn)}
+pre{overflow:auto;background:var(--terminal);border:1px solid var(--line);
+ padding:16px;border-radius:var(--r-md);font-family:"Fira Code",monospace;font-size:.82rem;color:var(--soft)}
+code{font-family:"Fira Code",monospace;font-size:.9em;color:var(--signal-text)}
+.dist{display:flex;height:28px;border-radius:var(--r-sm);overflow:hidden;margin:14px 0;border:1px solid var(--line)}
+.dist i{display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:600;
+ color:var(--on-signal);font-size:.85rem}
+.price{font-size:2.2rem;font-weight:700;letter-spacing:-.02em}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{padding:7px 0;color:var(--soft)}
+.checklist li::before{content:"✓ ";color:var(--petrol-text);font-weight:700}
+ul.checks{list-style:none;padding:0;margin:0}
+ul.checks li{padding:11px 0;border-bottom:1px solid var(--line);line-height:1.5;color:var(--soft)}
+ul.checks li:last-child{border-bottom:0}
+.detail{display:block;color:var(--muted);font-size:.86rem;word-break:break-word}
+.spin{display:inline-block;width:16px;height:16px;border:3px solid var(--line-strong);
+ border-top-color:var(--signal);border-radius:50%;animation:s .8s linear infinite;
+ vertical-align:-3px;margin-right:8px}
+@keyframes s{to{transform:rotate(360deg)}}
+.avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;
+ filter:grayscale(1) contrast(1.05);border:1px solid rgba(0,207,255,.45)}
+footer{color:var(--muted);font-size:.9rem;line-height:1.7;margin-top:40px;
+ border-top:1px solid var(--line);padding-top:24px}
+footer b{color:var(--soft)}
+/* shell SaaS: sidebar grafite, header sticky blur */
+.shell{display:grid;grid-template-columns:264px 1fr;min-height:100vh}
+.side{background:var(--night);border-right:1px solid var(--line);padding:26px 18px;
+ position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column}
+.brand{display:block;text-decoration:none}
+.brand img.logo{height:30px;width:auto;display:block}
+.brand .product{margin-top:14px;color:var(--ink);font-weight:600;font-size:1rem;line-height:1.3}
+.brand .product span{color:var(--signal)}
+.brand .tagline{color:var(--muted);font-size:.88rem;margin-top:2px}
+.nav{margin-top:28px;display:grid;gap:2px}
+.nav h3{color:var(--petrol-text);font-family:"Fira Code",monospace;font-size:.68rem;font-weight:500;
+ letter-spacing:.16em;text-transform:uppercase;margin:20px 12px 6px}
+.nav a{color:var(--soft);text-decoration:none;padding:9px 12px;border-radius:var(--r-sm);
+ font-weight:500;font-size:.95rem;border-left:2px solid transparent;
+ transition:color var(--dur) var(--ease),background var(--dur) var(--ease)}
+.nav a:hover{color:var(--ink);background:var(--surface)}
+.nav a[aria-current=page]{color:var(--ink);background:var(--surface);border-left-color:var(--signal)}
+.side .plan{margin-top:auto;border:1px solid var(--line);border-radius:var(--r-md);
+ padding:16px;font-size:.9rem;color:var(--soft);background:var(--surface)}
+.side .plan b{color:var(--ink)}
+.side .plan a{color:var(--signal-text);font-weight:600;text-decoration:none}
+.main{padding:0 clamp(18px,4vw,48px) 72px;max-width:1180px;width:100%;margin:0 auto}
+.topbar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;gap:16px;
+ align-items:center;padding:16px 0;margin-bottom:8px;
+ background:rgba(12,16,17,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.topbar .crumb{font-family:"Fira Code",monospace;font-size:.75rem;letter-spacing:.12em;
+ text-transform:uppercase;color:var(--muted)}
+.topbar .who{display:flex;align-items:center;gap:12px;color:var(--soft);font-size:.92rem}
+.topbar .who img{width:40px;height:40px}
+.page-head{padding:34px 0 6px}
+.menu-btn{display:none}
+@media(max-width:900px){
+ .shell{grid-template-columns:1fr}
+ .side{position:static;height:auto}
+ .nav{display:none}.nav.open{display:grid}
+ .menu-btn{display:inline-flex;margin-top:16px}
+ .side .plan{margin-top:20px}
+ h1{font-size:2rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+/* Painel SaaS refinado (17/12/2026 17:49) — escala de ferramenta, landing intacta.
+   Tudo escopado em .shell: index/landing mantém escala grande. */
+.shell{grid-template-columns:232px 1fr;font-size:14.5px;line-height:1.55}
+.shell .side{padding:20px 14px}
+.shell .brand img.logo{height:24px}
+.shell .brand .product{margin-top:10px;font-size:.92rem}
+.shell .brand .tagline{font-size:.78rem}
+.shell .new-check{width:100%;margin-top:18px}
+.shell .nav{margin-top:14px;gap:1px}
+.shell .nav h3{font-size:.64rem;margin:16px 10px 5px}
+.shell .nav a{padding:7px 10px;font-size:.875rem;line-height:1.35;border-radius:8px}
+.shell .nav .util{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);display:grid;gap:1px}
+.shell .nav .util a{font-size:.82rem;color:var(--muted);padding:5px 10px}
+.shell .nav .util a:hover,.shell .nav .util a[aria-current=page]{color:var(--ink)}
+.shell .side .plan{padding:13px;font-size:.82rem;line-height:1.5;display:grid;gap:5px}
+.shell .side .plan span{color:var(--muted)}
+.shell .side .plan a{color:var(--signal-text);font-weight:600;text-decoration:none}
+.shell .side .plan .muted-link{color:var(--soft);font-weight:500}
+.shell .main{max-width:1060px;padding:0 clamp(16px,3vw,36px) 48px}
+.shell .topbar{padding:10px 0;margin-bottom:2px;min-height:52px}
+.shell .topbar .crumb{font-size:.68rem}
+.shell .topbar .who{gap:9px;font-size:.85rem}
+.shell .initial{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--raised);border:1px solid var(--line-strong);color:var(--signal-text);font-weight:600;font-size:.8rem}
+.shell .page-head{padding:22px 0 4px}
+.shell h1{font-size:1.6rem;line-height:1.15;margin-bottom:6px}
+.shell h2{font-size:1.06rem;line-height:1.3;margin-bottom:6px}
+.shell h3{font-size:.95rem;margin-bottom:5px}
+.shell .sub{font-size:.9rem;line-height:1.55}
+.shell .eyebrow{font-size:.68rem;margin-bottom:8px}
+.shell .card{padding:20px;border-radius:var(--r-md);margin:12px 0}
+.shell .grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.shell .metric{padding:14px 16px}
+.shell .metric b{font-size:1.45rem}
+.shell .metric span{font-size:.78rem}
+.shell button,.shell .btn{min-height:38px;padding:.5rem 1.05rem;font-size:.875rem}
+.shell .btn.sm{min-height:32px;padding:.32rem .8rem;font-size:.82rem}
+.shell .chip{min-height:32px;padding:.32rem .8rem;font-size:.82rem}
+.shell input,.shell textarea,.shell select{padding:10px 12px;font-size:.9rem}
+.shell label{font-size:.85rem;margin:10px 0 5px}
+.shell .hint{color:var(--muted);font-size:.8rem;margin:8px 0 0}
+.shell table{font-size:.875rem}
+.shell th,.shell td{padding:8px}
+.shell .badge{padding:2px 9px;font-size:.68rem}
+.shell .grade{width:48px;height:48px;font-size:1.4rem}
+.shell .price{font-size:1.7rem}
+.shell pre{padding:12px;font-size:.78rem}
+.shell .dist{height:22px;margin:10px 0}
+.shell ul.checks li{padding:8px 0}
+.shell .checklist li{padding:5px 0}
+.shell footer{margin-top:28px;padding-top:16px;font-size:.82rem;line-height:1.55}
+.shell .empty-state{text-align:left}
+@media(max-width:900px){
+ .shell{grid-template-columns:1fr}
+ .shell .side{padding:14px 16px}
+ .shell .topbar .crumb{display:none}
+ .shell .topbar{justify-content:flex-end}
+ .shell .brand .tagline,.shell .side .plan{display:none}
+ .shell .new-check{width:auto;margin-top:12px}
+ .shell .menu-btn{display:inline-flex;margin:12px 0 0 8px;min-height:38px}
+ .shell h1{font-size:1.45rem}
+ .shell .main{padding:0 16px 40px}
+ .shell .card{padding:16px}}
+
+.card{overflow-x:auto}input,select,textarea{font-size:16px}.chip,.menu-btn{min-height:44px}

@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>Create account — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Free beta workspace.">
+<link rel="canonical" href="https://checker.camillodantas.com/signup.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,store,esc} from './app.js';import {validateSignup,addProject} from './saas-core.js';
+const wl=new URLSearchParams(location.search).get('waitlist');const p=shell(wl?'Join the waitlist':'Create your free workspace','Account',wl?'Waitlist for '+wl+': no card, no charge. Create the free workspace and we email you only when billing is real. '+'Save sites, history and monitoring. Free beta: your account data stays on this device — no password is asked or stored, and nothing is charged. Server accounts with magic-link/Google sign-in are planned.');
+p.innerHTML=`<div class="card"><form id="f">
+<label>Your name<input id="name" autocomplete="name" required placeholder="Ana Silva"></label>
+<label>Work email<input id="email" type="email" autocomplete="email" required placeholder="ana@company.com"></label>
+<label>Company / segment<input id="company" placeholder="Founder, SaaS"></label>
+<label>Your site<input id="site" type="text" placeholder="https://your-site.com"></label>
+<label style="font-weight:400"><input id="consent" type="checkbox" style="width:auto"> I agree to store this workspace data on my device and to be contacted about the beta. I can export or delete it anytime in Settings.</label>
+<p><button>Create free workspace</button></p><p class="sub" id="msg" aria-live="polite"></p></form></div>`;
+p.querySelector('#f').onsubmit=e=>{e.preventDefault();const r=validateSignup({name:p.querySelector('#name').value,email:p.querySelector('#email').value,company:p.querySelector('#company').value,site:p.querySelector('#site').value,consent:p.querySelector('#consent').checked});
+const m=p.querySelector('#msg');if(!r.ok){m.innerHTML='<span class="bad">Check: '+esc(r.errors.join(', '))+'</span>';return}
+store.set('user',r.user);if(r.user.site){const a=addProject(store.get('projects',[]),r.user.site);if(a.ok)store.set('projects',a.items)}
+m.innerHTML='<span class="ok"><b>Workspace created ✓</b></span> Opening your dashboard…';setTimeout(()=>location.href='dashboard.html',700)};
+</script></body></html>

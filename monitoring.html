@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>Monitoring — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Watch AI visibility over time.">
+<link rel="canonical" href="https://checker.camillodantas.com/monitoring.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,projects,esc,apiCheck} from './app.js';
+const p=shell('Monitoring','Workspace','Re-check saved sites and watch the delta. Weekly automatic alerts are a planned Pro feature — manual re-check is free now, no fake alerts.');
+const ps=projects();
+p.innerHTML=(ps.length?`<div class="card"><table><tr><th>Site</th><th>Last score</th><th></th></tr>${ps.map((s,i)=>`<tr><td>${esc(s.host)}</td><td>${s.lastScore??'—'}</td><td><button class="ghost" data-i="${i}">Re-check now</button></td></tr>`).join('')}</table><p class="sub" id="msg" aria-live="polite"></p></div>`
+:`<div class="card"><h2>Add a site first</h2><p class="sub">Monitoring watches your saved sites.</p><a class="btn" href="sites.html">Add site</a></div>`)+
+`<div class="card"><h2>Planned: Pro monitoring US$29/mo</h2><p class="sub">Weekly re-checks, alert when a crawler gets blocked or llms.txt disappears, 12-month history. Join via pricing — charged only when billing is real.</p><a class="btn ghost" href="pricing.html">See plans</a></div>`;
+p.querySelectorAll('[data-i]').forEach(b=>b.onclick=async()=>{const s=projects()[+b.dataset.i];b.disabled=true;
+ try{const r=await apiCheck(s.url);p.querySelector('#msg').textContent=s.host+': now grade '+r.grade+' · '+r.scores.overall+'/100 (was '+(s.lastScore??'—')+')'}catch{p.querySelector('#msg').textContent='Could not re-check right now.'}b.disabled=false});
+</script></body></html>

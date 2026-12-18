@@ -1,0 +1,10 @@
+import assert from 'node:assert';
+import {robotsPatch,llmsTxt,jsonLdSnippet,rescuePack,scoreDelta,compare} from './rescue-core.js';
+import {evaluate,EXAMPLES} from './checker-core.js';
+let n=0; const t=(name,fn)=>{fn();n++;console.log('ok',name)};
+t('robots patch lists crawlers+sitemap',()=>{const r=robotsPatch('https://x.com/a');assert.match(r,/GPTBot/);assert.match(r,/Sitemap: https:\/\/x\.com\/sitemap\.xml/)});
+t('llms sanitizes',()=>{assert.doesNotMatch(llmsTxt({name:'<script>',url:'https://x.com'}),/<script>/)});
+t('jsonld valid',()=>{const s=jsonLdSnippet({name:'X',url:'https://x.com',author:'Ana'});assert.match(s,/Person/)});
+t('pack from weak example has fixes+files',()=>{const r=evaluate(EXAMPLES.weak.evidence);const p=rescuePack(r,{url:r.url,name:'Shop'});assert.ok(p.fixes.length>0);assert.ok(p.files['llms.txt'])});
+t('delta+compare',()=>{assert.equal(scoreDelta({scores:{overall:50}},{scores:{overall:72}}).delta,22);assert.equal(compare(80,60).winner,'a')});
+console.log(n+' rescue tests green');

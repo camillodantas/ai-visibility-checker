@@ -1,0 +1,263 @@
+{
+ "n": 50,
+ "ok": 50,
+ "grades": {
+  "A": 16,
+  "C": 12,
+  "D": 6,
+  "B": 16
+ },
+ "results": [
+  {
+   "site": "camillodantas.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "wikipedia.org",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "example.com",
+   "grade": "D",
+   "confidence": 100
+  },
+  {
+   "site": "nytimes.com",
+   "grade": "C",
+   "confidence": 76
+  },
+  {
+   "site": "bbc.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "github.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "openai.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "anthropic.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "google.com",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "microsoft.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "apple.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "amazon.com",
+   "grade": "D",
+   "confidence": 100
+  },
+  {
+   "site": "netflix.com",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "spotify.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "airbnb.com",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "uber.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "shopify.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "stripe.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "vercel.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "cloudflare.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "wordpress.org",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "mozilla.org",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "python.org",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "nodejs.org",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "stackoverflow.com",
+   "grade": "A",
+   "confidence": 38
+  },
+  {
+   "site": "reddit.com",
+   "grade": "D",
+   "confidence": 67
+  },
+  {
+   "site": "linkedin.com",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "x.com",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "instagram.com",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "youtube.com",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "tiktok.com",
+   "grade": "D",
+   "confidence": 100
+  },
+  {
+   "site": "pinterest.com",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "medium.com",
+   "grade": "D",
+   "confidence": 71
+  },
+  {
+   "site": "substack.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "notion.so",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "figma.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "canva.com",
+   "grade": "D",
+   "confidence": 71
+  },
+  {
+   "site": "hubspot.com",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "salesforce.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "adobe.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "oracle.com",
+   "grade": "A",
+   "confidence": 31
+  },
+  {
+   "site": "ibm.com",
+   "grade": "B",
+   "confidence": 84
+  },
+  {
+   "site": "intel.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "nvidia.com",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "tesla.com",
+   "grade": "A",
+   "confidence": 31
+  },
+  {
+   "site": "nasa.gov",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "mit.edu",
+   "grade": "C",
+   "confidence": 100
+  },
+  {
+   "site": "harvard.edu",
+   "grade": "A",
+   "confidence": 100
+  },
+  {
+   "site": "stanford.edu",
+   "grade": "B",
+   "confidence": 100
+  },
+  {
+   "site": "ox.ac.uk",
+   "grade": "A",
+   "confidence": 31
+  }
+ ],
+ "note": "score em scores.overall na API; agregado por grade"
+}

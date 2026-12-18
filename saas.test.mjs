@@ -1,0 +1,16 @@
+import assert from 'node:assert';
+import {validateSignup,addProject,recordCheck,dashboardStats,PLANS} from './saas-core.js';
+let n=0;const ok=(c,m)=>{assert(c,m);n++;console.log('ok',m)};
+ok(validateSignup({name:'Ana',email:'ana@x.com',consent:true}).ok,'valid signup');
+ok(!validateSignup({name:'Ana',email:'bad',consent:true}).ok,'bad email rejected');
+ok(!validateSignup({name:'Ana',email:'ana@x.com'}).ok,'consent required');
+ok(validateSignup({name:'Ana',email:'ANA@X.COM',site:'example.com',consent:true}).user.site==='https://example.com/','site normalized');
+let p=addProject([],'https://example.com');ok(p.ok&&p.items.length===1,'project added');
+ok(!addProject(p.items,'https://example.com/other').ok,'duplicate host rejected');
+ok(!addProject([],'javascript:alert(1)').ok,'non-http rejected');
+const h=recordCheck([],{url:'https://example.com/',grade:'B',scores:{overall:80,readability:90,crawler:70,citation:80},confidence:100});
+ok(h.length===1&&h[0].host==='example.com','check recorded');
+ok(recordCheck(h,null).length===1,'null result ignored');
+const s=dashboardStats(p.items,h);ok(s.projects===1&&s.avgScore===80&&s.sitesChecked===1,'dashboard stats');
+ok(PLANS.length===4&&PLANS[0].status==='live'&&PLANS[1].status==='planned','plans honest status');
+console.log(n+' saas tests green');

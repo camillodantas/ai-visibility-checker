@@ -1,0 +1,50 @@
+{
+ "outputDirectory": ".",
+ "rewrites": [
+  {
+   "source": "/pt-br",
+   "destination": "/checker.html"
+  },
+  {
+   "source": "/pt-br/",
+   "destination": "/checker.html"
+  },
+  {
+   "source": "/en",
+   "destination": "/checker.html"
+  },
+  {
+   "source": "/en/",
+   "destination": "/checker.html"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(app.css|app.js|brand.css)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+   ]
+  },
+  {
+   "source": "/icons/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=2592000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/video/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=604800"
+    }
+   ]
+  }
+ ]
+}

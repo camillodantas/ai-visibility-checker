@@ -1,0 +1,67 @@
+{
+ "name": "AI Visibility Checker \u2014 Camillo Dantas",
+ "short_name": "AI Checker",
+ "description": "Check whether AI crawlers can read your site, with separated scores, evidence and fix-first.",
+ "lang": "en",
+ "start_url": "/checker.html",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0c1011",
+ "theme_color": "#0c1011",
+ "categories": [
+  "utilities",
+  "productivity",
+  "business"
+ ],
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Check a site",
+   "short_name": "Check",
+   "url": "/checker.html",
+   "icons": [
+    {
+     "src": "/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "History",
+   "short_name": "History",
+   "url": "/reports.html",
+   "icons": [
+    {
+     "src": "/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

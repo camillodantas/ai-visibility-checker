@@ -1,0 +1,14 @@
+import assert from 'node:assert';import {evaluate,EXAMPLES} from './checker-core.js';
+import {eeatFromEvidence} from './eeat-core.js';import {explain,answerQuestion} from './explain-core.js';
+let n=0;const t=(name,fn)=>{fn();n++;console.log('ok',name)};
+const strong=evaluate(EXAMPLES.strong.evidence),weak=evaluate(EXAMPLES.weak.evidence);
+const es=eeatFromEvidence(strong,EXAMPLES.strong.evidence.html),ew=eeatFromEvidence(weak,EXAMPLES.weak.evidence.html);
+t('strong eeat beats weak',()=>{assert(es.siteEEAT>ew.siteEEAT);assert(es.authorEEAT>ew.authorEEAT)});
+t('veracity is sqrt(site*author)',()=>assert(Math.abs(es.veracityWeight-Math.round(Math.sqrt(es.siteEEAT*es.authorEEAT)))<=1));
+t('forgery risk higher on weak',()=>assert(ew.forgeryRisk>es.forgeryRisk));
+t('unknown html never penalizes',()=>{const e=eeatFromEvidence(strong,null);assert(e.forgeryRisk===null);assert(e.confidence<100)});
+t('explainer grounded in failed checks',()=>{const x=explain(weak,ew);assert(x.text.includes('Fix first'));assert(x.factsUsed.failed.length>0);assert(!/guaranteed citation(?!.*No)/.test(x.text)||x.text.includes('No citation guarantee'))});
+t('explainer PT',()=>assert(explain(weak,ew,'pt').text.includes('Corrija primeiro')));
+t('Q&A author + fix + bots',()=>{assert(answerQuestion(strong,es,'author trust?').includes('Verifiability'));assert(answerQuestion(weak,ew,'what fix first?').length>10);assert(answerQuestion(weak,ew,'which bots blocked?').includes('GPTBot'))});
+t('honesty present',()=>assert(es.honesty.includes('not truth')));
+console.log(n+' eeat/explain tests passed');

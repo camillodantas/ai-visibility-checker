@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>Rescue Pack — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Correction files ready to review.">
+<link rel="canonical" href="https://checker.camillodantas.com/rescue.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,checkForm,esc} from './app.js';import {rescuePack} from './rescue-core.js';
+const p=shell('Rescue Pack','Tools','Diagnose, download correction files, publish, re-check and verify your delta. Basic files free; full pack US$49 planned.');
+checkForm(p,(r,out)=>{const pack=rescuePack(r,{url:r.url,name:new URL(r.url).hostname,description:r.verdict});
+out.innerHTML=`<p class="sub"><b>Grade ${esc(r.grade)} · ${r.scores.overall??'—'}/100</b> — ${pack.fixes.length} fix(es) by impact. Review before publishing.</p><p>${Object.keys(pack.files).map(f=>`<button class="ghost" data-dl="${esc(f)}">⬇ ${esc(f)}</button>`).join(' ')}</p><p><small>${esc(pack.verify)}</small></p>`;
+out.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pack.files[b.dataset.dl]],{type:'text/plain'}));a.download=b.dataset.dl;a.click()})});
+</script></body></html>

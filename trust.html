@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>Trust — AI Visibility Checker by Camillo Dantas</title><meta name="description" content="Privacy, beta terms, data, security, support and status.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head>
+<body><script type="module">
+import {shell} from './app.js';
+const p=shell('Trust center','Product','Privacy, beta terms, data, security, support and status — in plain words.');
+p.innerHTML=`<div class="card"><h2>Privacy &amp; data</h2><p class="sub">The free checker needs no login. Aggregate usage events (event name, source, grade/score) are logged to prove real use; the checked host is not stored in events. Your beta workspace (name, email, company, sites, history) stays in your browser on this device — export or delete it anytime in Settings. If you tap Explain with AI, a minimal summary (host, grade, failing checks, fix-first) is sent to Groq to explain the result; the score itself is deterministic and never changed by AI. Nothing is sold. A consented quote is only sent when you copy it or open your email app yourself.</p></div>
+<div class="card"><h2>Beta terms</h2><p class="sub">Free beta, as-is. Scores measure AI-readiness and verifiability from public signals — never truth, ranking, traffic or guaranteed citation. Rescue Pack files are suggestions: review before publishing. Paid plans shown as planned are not charged and have no checkout yet.</p></div>
+<div class="card"><h2>Security</h2><p class="sub">Checks run server-side against public URLs only; private addresses are blocked, responses are size- and time-limited, and no credentials are asked or stored. Report issues to <a href="mailto:contato@camillodantas.com.br">contato@camillodantas.com.br</a>.</p></div>
+<div class="card"><h2>Support &amp; status</h2><p class="sub">Support: <a href="mailto:contato@camillodantas.com.br">contato@camillodantas.com.br</a> (written, asynchronous). Live status: <a href="/api/health">/api/health</a>. Built by Camillo Dantas, SEO-for-AI specialist, creator of Citation Share™. Seja a fonte.</p></div>`;
+</script></body></html>

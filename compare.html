@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>Compare — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Compare two sites for AI visibility.">
+<link rel="canonical" href="https://checker.camillodantas.com/compare.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,apiCheck,esc,metric} from './app.js';import {compare} from './rescue-core.js';
+const p=shell('Compare','Tools','You vs a competitor: who can AI crawlers read, and who is ready to be cited?');
+p.innerHTML=`<div class="card"><form class="inline" id="f"><input id="a" type="text" required placeholder="https://your-site.com"><input id="b" type="text" required placeholder="https://competitor.com"><button>Compare</button></form><div id="out" aria-live="polite"></div></div>`;
+p.querySelector('#f').onsubmit=async e=>{e.preventDefault();const o=p.querySelector('#out');o.innerHTML='<p class="sub">Checking both…</p>';
+try{const[a,b]=await Promise.all([apiCheck(p.querySelector('#a').value.trim(),{save:false}),apiCheck(p.querySelector('#b').value.trim(),{save:false})]);const c=compare(a,b);
+o.innerHTML=`<div class="grid">${metric(a.scores.overall,esc(a.url)+' · '+a.grade)}${metric(b.scores.overall,esc(b.url)+' · '+b.grade)}</div><p class="sub">${c.winner==='tie'?'Tie.':'Gap: '+c.gap+' points — the '+(c.winner==='a'?'first':'second')+' site is more AI-readable.'}</p>`}
+catch{o.innerHTML='<p class="bad">Could not check one of those URLs.</p>'}};
+</script></body></html>

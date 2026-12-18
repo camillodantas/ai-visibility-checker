@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>AI Visibility Checker — can AI crawlers read your site?</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary">
+<meta name="description" content="Free 15-second check: can AI crawlers read your site, and is it ready to be cited by AI answers? No login.">
+<link rel="canonical" href="https://checker.camillodantas.com/">
+<meta name="author" content="Camillo Dantas">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AI Visibility Checker — Citation Rescue OS","url":"https://checker.camillodantas.com/","author":{"@type":"Person","name":"Camillo Dantas","url":"https://camillodantas.com","sameAs":["https://www.linkedin.com/in/camillodantas","https://github.com/camillodantas"]}}</script>
+<meta property="og:title" content="AI Visibility Checker"><meta property="og:description" content="Can AI crawlers read your site? Scores, evidence and fix-first list in 15 seconds.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="brand.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>main{max-width:1080px;margin:auto;padding:0 clamp(18px,4vw,48px) 72px}.hero{padding:clamp(48px,8vw,88px) 0 8px}.hero h1{font-size:clamp(2.5rem,6vw,4.25rem);font-weight:800;letter-spacing:-.04em;line-height:1.04}.hero h1 em{font-style:normal;color:var(--signal)}form#f{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 14px;background:var(--surface);border:1px solid var(--line);padding:10px;border-radius:var(--r-lg)}form#f input{flex:1;min-width:240px;width:auto}.author{display:flex;gap:16px;align-items:center;margin-top:36px}.author img{width:64px;height:64px}.topnav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0;border-bottom:1px solid var(--line)}.topnav img{height:28px}.topnav nav{display:flex;gap:20px;flex-wrap:wrap}.topnav nav a{color:var(--soft);text-decoration:none;font-weight:500;font-size:.95rem}.topnav nav a:hover{color:var(--signal)}.topnav nav a.cta{color:var(--signal-text);font-weight:600}</style><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><main>
+<header class="topnav"><a href="index.html" aria-label="Camillo Dantas — AI Visibility Checker"><img src="assets/logo.svg" alt="Camillo Dantas"></a>
+<nav><a href="dashboard.html">Dashboard</a><a href="sites.html">My Sites</a><a href="eeat.html">E-E-A-T</a><a href="rescue.html">Rescue</a><a href="compare.html">Compare</a><a href="benchmark.html">Benchmark</a><a href="pricing.html">Pricing</a><a href="api-docs.html">API</a><a class="cta" href="signup.html">Save my site free</a></nav></header>
+<section class="hero">
+<p class="eyebrow">Citation Share™ · Open Citation Share</p>
+<h1>Can AI crawlers <em>read your site?</em></h1>
+<p class="sub">AI answers cite pages they can read. Paste any URL for a 15-second audit — readability, access for 13 AI crawlers, and citation readiness, scored separately with evidence and confidence. No login. Aggregate usage events (grade, source) are logged for proof of real use; no name/email is stored unless you consent below.</p>
+<form id="f"><label class="sub" for="u" style="align-self:center;padding-left:8px">URL</label><input id="u" type="text" inputmode="url" placeholder="https://your-site.com" required><button id="go">Check now</button></form>
+<div class="row"><span class="sub" style="font-size:.9rem">Try:</span>
+<button class="chip" data-url="https://camillodantas.com">camillodantas.com</button>
+<button class="chip" data-url="https://en.wikipedia.org/wiki/Search_engine_optimization">Wikipedia</button>
+<button class="chip" data-url="https://example.com">example.com</button>
+<button class="chip" id="ex-strong" type="button">Strong example</button>
+<button class="chip" id="ex-weak" type="button">Weak example</button>
+<small>Examples are labeled simulations.</small></div>
+<div id="out" aria-live="polite"></div>
+<section class="card"><h2>How to read this</h2><p class="sub">Three separate scores, never one hidden number. <b>Readability</b>: HTTPS, live HTML, language, clean URL. <b>Crawler access</b>: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and 8 more in robots.txt, noindex signals, sitemap declared and live. <b>Citation readiness</b>: title, description, H1, canonical, valid JSON-LD, named author, Open Graph, llms.txt, substantive text. <b>Confidence</b> says how much could be verified — unknown is never counted as failure. This measures readiness, not truth, ranking, or guaranteed citation.</p></section>
+
+<section class="card" id="benchmark"><h2>Benchmark: 50 real sites checked</h2>
+<p class="sub">We ran this checker on 50 well-known sites (17 Dec 2026, live API, 50/50 completed). Even famous brands are not all AI-readable:</p>
+<div class="dist" role="img" aria-label="Grades: A 16, B 16, C 12, D 6 of 50"><i style="background:#00cfff;width:32%">A · 16</i><i style="background:#5fafce;width:32%">B · 16</i><i style="background:#2e7fa0;width:24%">C · 12</i><i style="background:#d9825b;width:12%">D · 6</i></div>
+<p class="sub">Grade A included camillodantas.com, microsoft.com, stripe.com, vercel.com and cloudflare.com. 36% scored C or D — that gap is the product: diagnose, rescue, verify.</p>
+<div class="row"><button class="chip" id="demo" type="button">▶ 60-second demo: check a real site</button></div></section>
+<section class="card" id="rescue"><h2>Citation Rescue Pack</h2>
+<p class="sub">After a check, download ready-to-review fixes — <code>robots-ai-patch.txt</code>, <code>llms.txt</code> and a JSON-LD snippet — publish them, then re-run to verify your score delta. Readiness only; no citation guarantee.</p>
+<div id="rescue-out"><p class="sub">Run a check above first; your Rescue Pack appears here.</p></div>
+<h3>Compare with a competitor</h3>
+<form id="cmp"><input id="cmp-a" type="text" placeholder="https://your-site.com" required><input id="cmp-b" type="text" placeholder="https://competitor.com" required><button>Compare</button></form>
+<div id="cmp-out" aria-live="polite"></div></section>
+<section class="card" id="join"><h2>Be a real user (optional)</h2>
+<p class="sub">The checker is free with no login. If it helped, leave a consented quote we may cite — that is how this project proves real users. Nothing is sent automatically; you copy the record or open your email app.</p>
+<label>Your name<input id="j-name" autocomplete="name" placeholder="Ana Silva"></label>
+<label>Role / segment<input id="j-seg" placeholder="Founder, SaaS"></label>
+<label>Your site<input id="j-site" type="text" placeholder="https://your-site.com"></label>
+<label>What did you find?<textarea id="j-quote" rows="3" placeholder="It showed GPTBot was blocked on my site…"></textarea></label>
+<label><input id="j-consent" type="checkbox" style="width:auto"> I consent to Camillo Dantas citing my name and quote as a real user of this checker.</label>
+<div class="row"><button class="chip" id="j-copy" type="button">Copy my user record</button><button class="chip" id="j-mail" type="button">Send by email</button></div>
+<p id="j-msg" class="sub" aria-live="polite"></p></section>
+<section class="card"><h2>Embed it / API</h2>
+<p class="sub">Free API: <code>GET /api/check?url=https://your-site.com</code> · Permalink: <code>/?url=…</code></p>
+<pre id="embed-code"></pre>
+<div class="row"><button class="chip" id="embed-copy" type="button">Copy embed code</button></div>
+<p class="sub">Roadmap after the event: free checker → Rescue Pack US$49 → weekly monitoring US$29/mo → deep GEO audit. Prices are plans, not promises.</p></section>
+<footer>Built for Merry Shipmas 2026 by <a href="https://camillodantas.com" rel="noopener"><b>Camillo Dantas</b></a> <a href="https://www.linkedin.com/in/camillodantas" rel="noopener" aria-label="Camillo Dantas on LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-3px"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>, SEO-for-AI specialist, creator of Citation Share™. Method declared pre-existing (Open Citation Share); this checker was built during the event. API: <code>/api/check?url=…</code> · <code>/api/health</code></footer>
+</main>
+<script type="module">
+import {evaluate,EXAMPLES} from './checker-core.js';
+import {rescuePack,compare} from './rescue-core.js';
+import {consentRecord} from './usage-core.js';
+import {answerQuestion} from './explain-core.js';
+const SRC=new URLSearchParams(location.search).get('utm_source')||new URLSearchParams(location.search).get('ref')||'direct';
+const track=(event,extra={})=>{try{navigator.sendBeacon&&navigator.sendBeacon('/api/event',new Blob([JSON.stringify({event,source:SRC,...extra})],{type:'application/json'}))}catch{}};
+track('page_view');
+const out=document.getElementById('out'),input=document.getElementById('u'),go=document.getElementById('go');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let last=null;
+function render(r,label){
+  if(r.error){out.innerHTML='<div class="card bad">Enter a valid public URL, e.g. https://your-site.com</div>';return}
+  last=r;
+  const m=(v,name)=>`<div class="metric"><b>${v===null?'?':v}</b><span>${name}${v===null?'':' /100'}</span><div class="bar"><i style="width:${v??0}%"></i></div></div>`;
+  out.innerHTML=(label?`<p class="sub">${esc(label)}</p>`:'')+
+   `<div class="card"><div class="head"><div class="grade" aria-label="Grade ${esc(r.grade||'?')}">${esc(r.grade||'?')}</div><div><b style="font-size:1.25rem">${esc(r.verdict)}</b><br><small>${esc(r.finalUrl||r.url)}${r.provisional?' · provisional (low confidence)':''}</small></div></div></div>`+
+   `<div class="grid">${m(r.scores.overall,'Overall')}${m(r.scores.readability,'Readability')}${m(r.scores.crawler,'Crawler access')}${m(r.scores.citation,'Citation readiness')}${m(r.confidence,'Confidence')}</div>`+
+   (r.eeat?`<div class="grid">${m(r.eeat.siteEEAT,'Site E-E-A-T')}${m(r.eeat.authorEEAT,'Author E-E-A-T')}${m(r.eeat.veracityWeight,'Verifiability Weight')}${m(r.eeat.forgeryRisk,'Low-verifiability pattern')}</div><p><small>${esc(r.eeat.honesty)}</small></p>`:'')+
+   (r.explain?`<div class="card"><h2>Automatic explanation (from measured evidence)</h2><pre style="white-space:pre-wrap">${esc(r.explain.text)}</pre><div class="row"><button class="chip" data-q="what fix first?" type="button">What fix first?</button><button class="chip" data-q="which bots blocked?" type="button">Which bots blocked?</button><button class="chip" data-q="author trust eeat?" type="button">E-E-A-T?</button></div><div id="qa" aria-live="polite"></div><p><small>Grounded explainer built in from measured evidence. Optional Groq AI explanation in the panel only explains — it never changes the deterministic score.</small></p></div>`:'')+
+   `<div class="card"><h2>Want the deep audit?</h2><p class="sub">Free checker → Rescue Pack (basic files free during the event; full pack US$49 planned) → monitoring US$29/mo planned → deep GEO audit by Camillo Dantas: <b>US$1,900</b> (BR R$7,900), monthly US$2,500. Written/asynchronous, no citation guarantee.</p><div class="row"><a href="https://camillodantas.com" style="color:var(--signal);font-weight:700">camillodantas.com →</a></div></div>`+
+   `<div class="card"><h2>Evidence</h2><ul class="checks">`+
+   r.checks.map(c=>`<li><span class="${c.state===true?'ok':c.state===false?'bad':'warn'}">${c.state===true?'✓':c.state===false?'✗':'?'}</span> ${esc(c.label)}${c.detail?`<span class="detail">${esc(c.detail)}</span>`:''}</li>`).join('')+
+   `</ul>${r.fixFirst.length?'<h2>Fix first</h2><ol>'+r.fixFirst.map(f=>`<li>${esc(f)}</li>`).join('')+'</ol>':'<p class="ok"><b>Nothing failing.</b> Next: earn citations with original data and clear answers.</p>'}`+
+   `<div class="row"><button class="chip" id="copy" type="button">Copy report</button><button class="chip" id="share" type="button">Copy share link</button></div>`+
+   `<p><small>${esc(r.honesty)} Next: ask an AI assistant a buyer question in your niche and see who gets cited — that is your Citation Share.</small></p>`+
+   `<details><summary>Advanced: JSON result</summary><pre>${esc(JSON.stringify(r,null,2))}</pre></details></div>`;
+  out.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{document.getElementById('qa').innerHTML='<pre style="white-space:pre-wrap">'+esc(answerQuestion(r,r.eeat,b.dataset.q))+'</pre>'});
+  track('check_completed',{grade:r.grade,score:r.scores.overall,url:r.url});import('./app.js').then(m=>m.saveCheck(r)).catch(()=>{})
+  const pack=rescuePack(r,{url:r.url,name:(()=>{try{return new URL(r.url).hostname}catch{return 'Website'}})(),description:r.verdict});
+  const ro=document.getElementById('rescue-out');
+  ro.innerHTML='<p class="sub"><b>Your Rescue Pack for '+esc(r.url)+'</b> — '+pack.fixes.length+' fix(es) by impact. Review before publishing.</p><div class="row">'+Object.keys(pack.files).map(f=>'<button class="chip" data-dl="'+esc(f)+'" type="button">⬇ '+esc(f)+'</button>').join('')+'</div><p><small>'+esc(pack.verify)+'</small></p>';
+  ro.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pack.files[b.dataset.dl]],{type:'text/plain'}));a.download=b.dataset.dl;a.click();track('rescue_downloaded',{url:r.url})});
+  document.getElementById('copy').onclick=async e=>{const txt=`AI Visibility Checker — ${r.url}\nGrade ${r.grade} · Overall ${r.scores.overall??'—'}/100 (Readability ${r.scores.readability}, Crawler ${r.scores.crawler}, Citation ${r.scores.citation}, Confidence ${r.confidence})\n${r.verdict}\nFix first:\n${r.fixFirst.map((f,i)=>`${i+1}. ${f}`).join('\n')||'—'}`;await navigator.clipboard.writeText(txt);e.target.textContent='Copied ✓'};
+  document.getElementById('share').onclick=async e=>{await navigator.clipboard.writeText(location.origin+location.pathname+'?url='+encodeURIComponent(r.url)+'&ref=share');track('share_copied',{url:r.url});e.target.textContent='Link copied ✓'};
+  out.scrollIntoView({behavior:'smooth',block:'start'});
+}
+async function grab(u){try{const r=await fetch(u);return r.ok?await r.text():null}catch{return null}}
+async function check(raw){
+  let url; try{url=new URL(raw)}catch{render({error:1});return}
+  go.disabled=true;go.textContent='Checking…';
+  out.innerHTML='<div class="card"><span class="spin"></span>Checking '+esc(url.hostname)+' — robots, sitemap, HTML, structured data…</div>';
+  try{
+    const r=await fetch('/api/check?url='+encodeURIComponent(url.href));
+    const data=await r.json();
+    if(r.ok&&!data.error){render(data);return}
+    if(data.error==='invalid_or_private_url'){out.innerHTML='<div class="card bad">That URL is invalid or points to a private address.</div>';return}
+    if(data.error==='rate_limited'){out.innerHTML='<div class="card warn">Too many checks — wait a minute and try again.</div>';return}
+    throw new Error('api');
+  }catch{
+    const [robotsText,llmsText,html]=await Promise.all([grab(url.origin+'/robots.txt'),grab(url.origin+'/llms.txt'),grab(url.href)]);
+    render(evaluate({url:url.href,robotsText,llms:llmsText===null?null:llmsText.length>0,html}));
+  }finally{go.disabled=false;go.textContent='Check now'}
+}
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();check(input.value.trim())});
+document.querySelectorAll('[data-url]').forEach(b=>b.onclick=()=>{input.value=b.dataset.url;check(b.dataset.url)});
+for(const k of ['strong','weak'])document.getElementById('ex-'+k).addEventListener('click',()=>render(evaluate(EXAMPLES[k].evidence),EXAMPLES[k].label));
+
+document.getElementById('demo').onclick=()=>{track('demo_started');input.value='https://camillodantas.com';check('https://camillodantas.com')};
+async function apiCheck(u){const r=await fetch('/api/check?url='+encodeURIComponent(u));const d=await r.json();if(!r.ok||d.error)throw new Error(d.error||'api');return d}
+document.getElementById('cmp').addEventListener('submit',async e=>{e.preventDefault();const o=document.getElementById('cmp-out');o.innerHTML='<p class="sub"><span class="spin"></span>Checking both…</p>';
+ try{const[a,b]=await Promise.all([apiCheck(document.getElementById('cmp-a').value.trim()),apiCheck(document.getElementById('cmp-b').value.trim())]);const c=compare(a,b);
+ o.innerHTML='<div class="grid"><div class="metric"><b>'+a.scores.overall+'</b><span>'+esc(a.url)+' · grade '+esc(a.grade)+'</span></div><div class="metric"><b>'+b.scores.overall+'</b><span>'+esc(b.url)+' · grade '+esc(b.grade)+'</span></div></div><p class="sub">'+(c.winner==='tie'?'Tie.':'Gap: '+c.gap+' points — '+(c.winner==='a'?'first':'second')+' site is more AI-readable.')+'</p>';track('compare_completed',{score:a.scores.overall,url:a.url});
+ }catch{o.innerHTML='<p class="bad">Could not check one of those URLs — use public https sites.</p>'}});
+function joinRecord(){return consentRecord({name:document.getElementById('j-name').value,segment:document.getElementById('j-seg').value,site:document.getElementById('j-site').value,quote:document.getElementById('j-quote').value,consent:document.getElementById('j-consent').checked})}
+document.getElementById('j-copy').onclick=async()=>{const r=joinRecord(),m=document.getElementById('j-msg');if(!r){m.textContent='Fill name + quote and tick consent first.';return}await navigator.clipboard.writeText(JSON.stringify(r,null,2));m.textContent='Copied ✓ — send it to Camillo to be counted as a real user.';track('signup_opt_in')};
+document.getElementById('j-mail').onclick=()=>{const r=joinRecord(),m=document.getElementById('j-msg');if(!r){m.textContent='Fill name + quote and tick consent first.';return}track('signup_opt_in');location.href='mailto:contato@camillodantas.com.br?subject='+encodeURIComponent('AI Visibility Checker — real user')+'&body='+encodeURIComponent(JSON.stringify(r,null,2))};
+const embed='<iframe src="'+location.origin+'/?url=https://your-site.com&ref=embed" width="100%" height="720" loading="lazy" title="AI Visibility Checker"></iframe>';
+document.getElementById('embed-code').textContent=embed;
+document.getElementById('embed-copy').onclick=async e=>{await navigator.clipboard.writeText(embed);e.target.textContent='Copied ✓'};
+const q=new URLSearchParams(location.search).get('url');
+if(q){input.value=q;check(q)}
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{})</script></body></html>

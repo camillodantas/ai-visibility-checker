@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>My Sites — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Saved sites in your workspace.">
+<link rel="canonical" href="https://checker.camillodantas.com/sites.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,projects,store,esc,apiCheck} from './app.js';import {addProject} from './saas-core.js';
+const p=shell('My Sites','Workspace','Save the sites you own or manage. Check any of them in one click; history builds your trend.');
+function render(msg=''){const ps=projects();
+p.innerHTML=`<div class="card"><form class="inline" id="add"><input id="u" type="text" required placeholder="https://your-site.com"><button>Add site</button></form><p class="sub" aria-live="polite">${esc(msg)}</p></div>`+
+(ps.length?`<div class="card"><table><tr><th>Site</th><th>Grade</th><th>Score</th><th>Last check</th><th></th></tr>${ps.map((s,i)=>`<tr><td><b>${esc(s.host)}</b></td><td>${esc(s.lastGrade??'—')}</td><td>${s.lastScore??'—'}</td><td><small>${esc((s.lastCheck||'never').slice(0,10))}</small></td><td><button class="ghost" data-check="${i}">Check</button> <button class="ghost" data-del="${i}">Remove</button></td></tr>`).join('')}</table><div id="out"></div></div>`
+:`<div class="card"><h2>No sites yet</h2><p class="sub">Add your site above — free beta, saved on this device.</p></div>`);
+p.querySelector('#add').onsubmit=e=>{e.preventDefault();const r=addProject(projects(),p.querySelector('#u').value.trim());
+ if(r.ok){store.set('projects',r.items);render('Site saved ✓')}else render(r.error==='duplicate'?'That site is already saved.':'Enter a valid public URL.')};
+p.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{const ps=projects();ps.splice(+b.dataset.del,1);store.set('projects',ps);render('Removed.')});
+p.querySelectorAll('[data-check]').forEach(b=>b.onclick=async()=>{b.disabled=true;b.textContent='Checking…';
+ try{const r=await apiCheck(projects()[+b.dataset.check].url);render('Checked: grade '+r.grade+' · '+r.scores.overall+'/100')}catch{render('Could not check that site right now.')}});}
+render();
+</script></body></html>

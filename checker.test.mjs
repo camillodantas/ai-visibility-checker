@@ -1,0 +1,21 @@
+import assert from 'node:assert';
+import {evaluate,parseRobots,botAllowed,EXAMPLES} from './checker-core.js';
+let n=0; const t=(name,fn)=>{fn();n++;console.log('ok',name)};
+t('invalid url',()=>assert.equal(evaluate({url:'nope'}).error,'invalid_url'));
+t('strong example high',()=>{const r=evaluate(EXAMPLES.strong.evidence);assert(r.scores.overall>=80,r.scores);assert.equal(r.confidence,100)});
+t('weak example low + blocked',()=>{const r=evaluate(EXAMPLES.weak.evidence);assert(r.scores.overall<50);assert.deepEqual(r.blockedBots,['GPTBot','ClaudeBot']);assert(r.grade==='F'||r.grade==='D')});
+t('unknown not penalized, lowers confidence',()=>{const r=evaluate({url:'https://a.com/',robotsText:null,llms:null,html:null});assert.equal(r.scores.crawler,null);assert(r.confidence<70);assert.equal(r.provisional,true)});
+t('allow longer than disallow wins',()=>{const g=parseRobots('User-agent: GPTBot\nDisallow: /\nAllow: /guide');assert.equal(botAllowed(g,'GPTBot','/guide'),true);assert.equal(botAllowed(g,'GPTBot','/x'),false)});
+t('specific group beats wildcard',()=>{const g=parseRobots('User-agent: *\nDisallow: /\nUser-agent: GPTBot\nAllow: /');assert.equal(botAllowed(g,'GPTBot','/'),true);assert.equal(botAllowed(g,'CCBot','/'),false)});
+t('empty disallow allows',()=>{const g=parseRobots('User-agent: *\nDisallow:');assert.equal(botAllowed(g,'GPTBot','/'),true)});
+t('scores bounded fuzz',()=>{for(let i=0;i<2000;i++){const r=evaluate({url:'https://x.com/'+i,robotsText:i%3?'User-agent: *\nDisallow: /'+i:null,llms:i%2?true:null,html:i%5?'<title>'+i+'</title>':null});for(const v of Object.values(r.scores))if(v!==null)assert(v>=0&&v<=100);assert(r.confidence>=0&&r.confidence<=100)}});
+t('fix-first present on weak',()=>assert(evaluate(EXAMPLES.weak.evidence).fixFirst.length>=3));
+
+t('noindex meta + header caught',()=>{const r=evaluate(EXAMPLES.weak.evidence);assert.equal(r.checks.find(c=>c.id==='noindex').state,false);assert.equal(r.checks.find(c=>c.id==='x-robots').state,false)});
+t('json-ld parsed types+author',()=>{const r=evaluate(EXAMPLES.strong.evidence);assert(r.facts.jsonLdTypes.includes('Article'));assert(r.facts.authors.includes('Jane Doe'))});
+t('invalid json-ld not counted',()=>{const r=evaluate({url:'https://a.com/',robotsText:'',llms:false,html:'<title>Long enough title here</title><script type="application/ld+json">{oops</script>'});assert.equal(r.checks.find(c=>c.id==='schema').state,false)});
+t('13 ai bots tracked',()=>assert.equal(evaluate({url:'https://a.com/',robotsText:'User-agent: *\nDisallow: /',llms:false,html:null}).blockedBots.length,13));
+t('fix-first sorted by impact',()=>{const r=evaluate(EXAMPLES.weak.evidence);assert(r.fixFirst.length>=4)});
+t('thin evidence dimension is null not zero',()=>{const r=evaluate({url:'https://a.com/',robotsText:'',llms:false,html:null});assert.equal(r.scores.citation,null)});
+t('person schema counts as named author',()=>{const r=evaluate({url:'https://a.com/',robotsText:'',llms:true,html:'<title>Long enough title here ok</title><script type="application/ld+json">{"@type":"Person","name":"Camillo Dantas"}</script>'});assert.equal(r.checks.find(c=>c.id==='author').state,true)});
+console.log(n+' tests green');

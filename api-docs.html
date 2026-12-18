@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>API & Embed — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Free API and embed.">
+<link rel="canonical" href="https://checker.camillodantas.com/api-docs.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,esc} from './app.js';
+const p=shell('API & Embed','Product','Free public API with fair-use rate limits. Same engine as the checker, evidence included.');
+const embed='<iframe src="'+location.origin+'/?url=https://your-site.com&ref=embed" width="100%" height="720" loading="lazy" title="AI Visibility Checker"></iframe>';
+p.innerHTML=`<div class="card"><h2>Check a URL</h2><pre>GET /api/check?url=https://your-site.com
+GET /api/check?url=https://your-site.com&lang=pt
+GET /api/health</pre><p class="sub">Returns grade, three separate scores, confidence, 13-crawler evidence, E-E-A-T, explanation and fix-first list. Private/internal URLs are rejected; unknown is never counted as failure.</p>
+<form class="inline" id="f"><input id="u" type="text" value="https://camillodantas.com" required><button>Try API</button></form><pre id="out" aria-live="polite">Response appears here.</pre></div>
+<div class="card"><h2>Embed</h2><pre>${esc(embed)}</pre><button id="copy">Copy embed code</button></div>`;
+p.querySelector('#f').onsubmit=async e=>{e.preventDefault();const o=p.querySelector('#out');o.textContent='Loading…';
+try{const r=await fetch('/api/check?url='+encodeURIComponent(p.querySelector('#u').value.trim()));const d=await r.json();
+o.textContent=JSON.stringify({grade:d.grade,scores:d.scores,confidence:d.confidence,verdict:d.verdict,fixFirst:d.fixFirst},null,2)}catch{o.textContent='API error — try a public https URL.'}};
+p.querySelector('#copy').onclick=async e=>{await navigator.clipboard.writeText(embed);e.target.textContent='Copied ✓'};
+</script></body></html>

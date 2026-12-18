@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover">
+<title>Settings — AI Visibility Checker by Camillo Dantas</title><meta property="og:image" content="https://checker.camillodantas.com/assets/camillo.jpg"><meta name="twitter:card" content="summary"><meta name="description" content="Workspace settings and data control.">
+<link rel="canonical" href="https://checker.camillodantas.com/settings.html"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0c1011"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"></head><body><script type="module">
+import {shell,user,store,projects,history,esc} from './app.js';
+const p=shell('Settings','Account','Your data, your control: export everything or delete the workspace from this device at any time.');
+const u=user();
+p.innerHTML=`<div class="card"><h2>Profile</h2>${u?`<table><tr><th>Name</th><td>${esc(u.name)}</td></tr><tr><th>Email</th><td>${esc(u.email)}</td></tr><tr><th>Company</th><td>${esc(u.company||'—')}</td></tr><tr><th>Plan</th><td>Free beta</td></tr></table>`:'<p class="sub">No workspace on this device.</p><a class="btn" href="signup.html">Create free workspace</a>'}</div>
+<div class="card"><h2>Data</h2><p class="sub">${projects().length} saved site(s), ${history().length} check(s) stored locally. Aggregate usage events (grade, score, source) are logged server-side for proof of real use — the checked host, name and email are not stored in events.</p>
+<p><button id="export">Export my data (JSON)</button> <button class="ghost" id="wipe">Delete workspace</button></p><p class="sub" id="msg" aria-live="polite"></p></div>`;
+p.querySelector('#export').onclick=()=>{const data={user:u,projects:projects(),history:history()};
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='ai-visibility-workspace.json';a.click()};
+p.querySelector('#wipe').onclick=()=>{if(!confirm('Delete workspace, sites and history from this device?'))return;
+['user','projects','history'].forEach(k=>store.del(k));p.querySelector('#msg').textContent='Deleted ✓';setTimeout(()=>location.href='index.html',600)};
+</script></body></html>

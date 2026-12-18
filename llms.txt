@@ -1,0 +1,7 @@
+# AI Visibility Checker — Citation Rescue OS
+
+> Free checker by Camillo Dantas: can AI crawlers read your site, E-E-A-T verifiability, evidence and fix-first list. No login.
+
+## Key pages
+- [Checker](https://checker.camillodantas.com/)
+- [Camillo Dantas](https://camillodantas.com)
