@@ -32,6 +32,8 @@
 <div class="row"><button class="chip" id="demo" type="button">▶ 60-second demo: check a real site</button></div></section>
 <section class="card" id="rescue"><h2>Citation Rescue Pack</h2>
 <p class="sub">After a check, download ready-to-review fixes — <code>robots-ai-patch.txt</code>, <code>llms.txt</code> and a JSON-LD snippet — publish them, then re-run to verify your score delta. Readiness only; no citation guarantee.</p>
+<div class="row"><button class="chip" id="copy-llms-template" type="button" style="font-weight:800;border:2px solid var(--signal);padding:12px 18px">📋 Copy llms.txt template</button><span id="copy-llms-msg" class="sub" aria-live="polite"></span></div>
+<p class="sub"><small>Peer-requested quick win: copy a valid llms.txt template, replace the name, description and key pages with yours, publish it at <code>/llms.txt</code>, then re-run the checker.</small></p>
 <div id="rescue-out"><p class="sub">Run a check above first; your Rescue Pack appears here.</p></div>
 <h3>Compare with a competitor</h3>
 <form id="cmp"><input id="cmp-a" type="text" placeholder="https://your-site.com" required><input id="cmp-b" type="text" placeholder="https://competitor.com" required><button>Compare</button></form>
@@ -54,7 +56,7 @@
 </main>
 <script type="module">
 import {evaluate,EXAMPLES} from './checker-core.js';
-import {rescuePack,compare} from './rescue-core.js';
+import {rescuePack,compare,llmsTxt} from './rescue-core.js';
 import {consentRecord} from './usage-core.js';
 import {answerQuestion} from './explain-core.js';
 const SRC=new URLSearchParams(location.search).get('utm_source')||new URLSearchParams(location.search).get('ref')||'direct';
@@ -63,6 +65,16 @@ track('page_view');
 const out=document.getElementById('out'),input=document.getElementById('u'),go=document.getElementById('go');
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let last=null;
+async function copyText(txt){try{await navigator.clipboard.writeText(txt);return true}catch{const t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch{}t.remove();return ok}}
+document.getElementById('copy-llms-template').onclick=async e=>{
+  const raw=(last&&last.url)||input.value.trim();let host='your-site.com',url='https://your-site.com/';
+  try{const u=new URL(raw);host=u.hostname;url=u.origin+'/'}catch{}
+  const txt=llmsTxt({name:host==='your-site.com'?'Your Website':host,url,description:'One clear sentence: what this site offers, who it serves, and why it is trustworthy.',pages:[{title:'Home',url},{title:'About',url:url+'about'},{title:'Services',url:url+'services'},{title:'Contact',url:url+'contact'}]});
+  const ok=await copyText(txt);const msg=document.getElementById('copy-llms-msg');
+  e.target.textContent=ok?'✓ llms.txt template copied':'Copy failed — select and copy manually';
+  msg.textContent=ok?'Copied ✓ Paste it into /llms.txt, edit the placeholders, publish, then re-run the checker.':'Clipboard blocked by the browser.';
+  track('llms_template_copied',{url:raw||'template'});setTimeout(()=>{e.target.textContent='📋 Copy llms.txt template'},4000);
+};
 function render(r,label){
   if(r.error){out.innerHTML='<div class="card bad">Enter a valid public URL, e.g. https://your-site.com</div>';return}
   last=r;
@@ -83,7 +95,8 @@ function render(r,label){
   track('check_completed',{grade:r.grade,score:r.scores.overall,url:r.url});import('./app.js').then(m=>m.saveCheck(r)).catch(()=>{})
   const pack=rescuePack(r,{url:r.url,name:(()=>{try{return new URL(r.url).hostname}catch{return 'Website'}})(),description:r.verdict});
   const ro=document.getElementById('rescue-out');
-  ro.innerHTML='<p class="sub"><b>Your Rescue Pack for '+esc(r.url)+'</b> — '+pack.fixes.length+' fix(es) by impact. Review before publishing.</p><div class="row">'+Object.keys(pack.files).map(f=>'<button class="chip" data-dl="'+esc(f)+'" type="button">⬇ '+esc(f)+'</button>').join('')+'</div><p><small>'+esc(pack.verify)+'</small></p>';
+  ro.innerHTML='<p class="sub"><b>Your Rescue Pack for '+esc(r.url)+'</b> — '+pack.fixes.length+' fix(es) by impact. Review before publishing.</p><div class="row"><button class="chip" id="copy-llms-pack" type="button" style="font-weight:800;border:2px solid var(--signal)">📋 Copy llms.txt template</button>'+Object.keys(pack.files).map(f=>'<button class="chip" data-dl="'+esc(f)+'" type="button">⬇ '+esc(f)+'</button>').join('')+'</div><p><small>'+esc(pack.verify)+'</small></p>';
+  ro.querySelector('#copy-llms-pack').onclick=async e=>{const ok=await copyText(pack.files['llms.txt']);e.target.textContent=ok?'✓ llms.txt copied — paste at /llms.txt':'Copy failed';track('llms_template_copied',{url:r.url});setTimeout(()=>{e.target.textContent='📋 Copy llms.txt template'},4000)};
   ro.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([pack.files[b.dataset.dl]],{type:'text/plain'}));a.download=b.dataset.dl;a.click();track('rescue_downloaded',{url:r.url})});
   document.getElementById('copy').onclick=async e=>{const txt=`AI Visibility Checker — ${r.url}\nGrade ${r.grade} · Overall ${r.scores.overall??'—'}/100 (Readability ${r.scores.readability}, Crawler ${r.scores.crawler}, Citation ${r.scores.citation}, Confidence ${r.confidence})\n${r.verdict}\nFix first:\n${r.fixFirst.map((f,i)=>`${i+1}. ${f}`).join('\n')||'—'}`;await navigator.clipboard.writeText(txt);e.target.textContent='Copied ✓'};
   document.getElementById('share').onclick=async e=>{await navigator.clipboard.writeText(location.origin+location.pathname+'?url='+encodeURIComponent(r.url)+'&ref=share');track('share_copied',{url:r.url});e.target.textContent='Link copied ✓'};
