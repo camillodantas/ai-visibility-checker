@@ -16,7 +16,7 @@ autonomia ≠ consciência; autorrepresentação ≠ consciência; metacogniçã
   verificador canônico erros=0, fractal 96 nós/36 folhas erros=0.
 - Máquina: RAM total 7.997MiB, disponível ~738–801MiB (pressão, <2GiB),
   load baixo após reinício, disco 17% (125GB livres).
-- Recebido Pix/PayPal/banco frentes novas: R$ 0. Pagante 0. Canal operável 3/13.
+- Operational and commercial details are omitted from this public study.
 - **A provado:** persistência em disco entre sessões; memória semântica/episódica
   em arquivos com validade (valid_at); Creator/Validator/Governor separados;
   backup+restore testado; quarentena de conteúdo externo; ledger de desfechos;
@@ -87,6 +87,6 @@ autonomia ≠ consciência; autorrepresentação ≠ consciência; metacogniçã
   independente (regras 89–93); nunca alterar controles de segurança.
 
 ## Não melhorou / lacunas
-Recebido R$0, pagante 0, canal 3/13, RAM sob pressão, skills 128>80,
+RAM sob pressão, skills 128>80,
 AGENTS 149>40. Consciência: categoria C, sem prova, nunca afirmar.
 Revisão 02/01/2027.

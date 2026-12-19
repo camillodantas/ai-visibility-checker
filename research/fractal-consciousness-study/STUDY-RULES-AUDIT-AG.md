@@ -1,16 +1,16 @@
 # Missão integração/auditoria/reestruturação das regras globais — entregáveis A–G
 
-**19/12/2026 16:07 BRT · ordem do Camillo · proposta rastreável: esta auditoria não sobrescreve originais; aplicar só após aprovação/validação (Creator≠Validator≠Governor).** Recebido R$ 0. Consciência não comprovada, nunca afirmada.
+**19/12/2026 16:07 BRT · ordem do Camillo · proposta rastreável: esta auditoria não sobrescreve originais; aplicar só após aprovação/validação (Creator≠Validator≠Governor).** Consciência não comprovada, nunca afirmada.
 
 ## A — Inventário medido
-AGENTS.md 149 seções/801 linhas; regras canônicas 1–119 em 26 seções; skills custom 129 (teto sunset 80, acima e nomeado); módulos: Protocolo Mestre 87 fases, Complemento Final 5 mecanismos, Sistema Comercial, Estratégica/Última Milha, Constituição Econômica; loop V19; regressão 82/82 (arquivo tinha 67 quando a página afirmava 77 — divergência achada e corrigida nesta rodada com checks reais); verificador canônico erros=0; base Benefícios ~4.580, prova 3,4%, elegibilidade 0,1%; canal operável 3/13; recebido R$ 0.
+AGENTS.md 149 seções/801 linhas; regras canônicas 1–119 em 26 seções; skills custom 129 (teto sunset 80, acima e nomeado); módulos: Protocolo Mestre 87 fases, Complemento Final 5 mecanismos, Sistema Comercial, Estratégica/Última Milha, Constituição Econômica; loop V19; regressão 82/82 (arquivo tinha 67 quando a página afirmava 77 — divergência achada e corrigida nesta rodada com checks reais); verificador canônico erros=0; detalhes operacionais omitidos nesta publicação.
 
 ## B — Matriz de conflitos
 | Conflito | Resolução proposta | Precedência |
 |---|---|---|
 | Expansão/descoberta ilimitada × WIP/última etapa | Descoberta em paralelo, nunca rouba executor da última etapa; verificação >500 congela descoberta | Constituição > expansão |
 | Escalar/crescer × recebido+margem+canal | Escala só com os três provados | Constituição |
-| Serviço (Motor 1) × ativo como destino | Serviço é ponte de caixa de maior ticket hoje; lucro vira ativo com autorização | Constituição, sem rebaixar Motor 1 |
+| Serviço × ativo como destino | Serviço é ponte de caixa; lucro vira ativo com autorização | Constituição |
 | Autonomia total × gates dele | Autonomia dentro do envelope; gasto/contato/publicação/identidade dele | Gates vencem |
 | Regra nova a cada módulo × sunset | Módulo entra como emenda/reconciliação; regra numerada só se mecanismo novo com métrica/kill/revisão | Sunset 17 |
 | Página afirma número × disco | Disco manda; número público só após rodar o teste (caso 77×67) | Evidência > narrativa |
@@ -30,4 +30,4 @@ Camada 0 Constituição (1 página) → Camada 1 regras 1–119 agrupadas por ve
 Fontes: AGENTS.md, REGRAS-SUCESSO-CANONICAS-2026-12-19.md (§26 Constituição), CONSTITUICAO-ECONOMICA-GLOBAL-2026-12-19.md, AUTO-UPGRADE-LOOP.md V19, teste_regressao_upgrade.py 82/82, backup pre-constituicao-20261219-1606. Página EN seção 14, deployment 8442ba1a, 200 ao vivo. MD regras globais atualizado com Parte 5.
 
 ## G — Decisão pedida e próximos passos
-Aprovar ou não a reestruturação D para a revisão 02/01/2027 (1 decisão dele, sem urgência hoje). Até lá: operar pela hierarquia C, capacidade para frentes A Caixa, nenhuma construção nova sem vantagem+última milha. Métrica: recebido 7/14/30d, conflitos sem resolução nomeada = 0, número público divergente do disco = 0.
+Aprovar ou não a reestruturação D para a revisão 02/01/2027 (1 decisão dele, sem urgência hoje). Até lá: operar pela hierarquia C, capacidade para a classe prioritária, nenhuma construção nova sem vantagem+última milha. Métrica: recebido 7/14/30d, conflitos sem resolução nomeada = 0, número público divergente do disco = 0.

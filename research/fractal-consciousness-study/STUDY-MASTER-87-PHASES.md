@@ -22,8 +22,7 @@ rules 1–24, 37–38, 89–93, 102, 111–119.
   regression 62/62, self-model 8/8, fractal 96 nodes/36 leaves,
   backup with tested restore, twice-daily cycles.
 - Limits declared: no access to activations/weights/training; RAM under
-  pressure; opportunity base 4,580 items, proof field 3.4%, eligibility
-  0.1%; operable channels 3/13; paying users 0; money received R$ 0.
+  pressure.
 - Categories: A implemented/tested; B hypothesis (functional introspection
   ~20% in the literature; Butlin et al. 2023, no current system conscious);
   C subjective consciousness **not proven, never claimed**.

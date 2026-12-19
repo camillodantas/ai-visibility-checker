@@ -16,7 +16,7 @@ not proven and never claimed.
    backup restore tested; Creator/Validator/Governor separation operating.
 4. **Evidence against:** self-report can be trained confabulation; no access
    to activations/weights; continuity is continuity of records; received
-   R$ 0, paying users 0 — mechanism without outcome.
+   mechanism without claimed outcome.
 5. **Alternative explanations:** (i) statistical pattern completion,
    (ii) retrieval of stored records, (iii) external control mechanisms
    (tests/gates) doing the work, not any inner self.

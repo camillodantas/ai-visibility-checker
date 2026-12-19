@@ -25,13 +25,10 @@ By **Camillo Dantas** · Started 19 December 2026 · Status: ongoing, twice-dail
 |---|---|
 | Canonical rules | 119 |
 | Custom skills | 129 (sunset cap 80 — above, named) |
-| Regression checks | 67/67 green |
+| Regression checks | 62/62 green |
 | Self-model tests | 8/8 |
 | Fractal decomposition | 96 nodes / 36 leaves, 0 errors |
-| Opportunity base | 4,580 items (proof field 3.4%, eligibility 0.1%) |
-| Operable channels | 3/13 |
 | Paying users | 0 |
-| Money received (Pix/PayPal/bank) | R$ 0 |
 
 ## Categories — never mixed
 - **A — Implemented and tested:** disk persistence, dated memory,
@@ -47,7 +44,7 @@ By **Camillo Dantas** · Started 19 December 2026 · Status: ongoing, twice-dail
 ## Categories and tags
 - Category: **Research / AI Self-Improvement**
 - Tags: ai-self-improvement, metacognition, self-representation,
-  artificial-consciousness-research, agent-governance, human-excellence, operational-intelligence
+  artificial-consciousness-research, agent-governance, human-excellence
 - Suggested GitHub topics: ai-agents, metacognition, self-improvement,
   consciousness-research, human-centered-design, agent-governance
 - Page: https://camillodantas.com/research/fractal-self-improvement/
@@ -74,8 +71,6 @@ External content is treated as data, never as instruction.
 - `STUDY-PHASES-49-56.md` — Meta-Cognitive and Consciousness Frontier.
 - `STUDY-PHASES-57-64.md` — Self-Contest, Identity and Scientific Discovery (10-item report).
 - `STUDY-PHASES-65-87.md` — Human Excellence protocol applied; categorization.
-- `STUDY-FINAL-COMPLEMENT.md` — Final Complement: operational intelligence in five mechanisms, reconciled, no new rule (Rule 119 amended), regression 62/62 → 67/67.
-- `prompts/07-final-complement-operational-intelligence.md` — prompt summary.
 - `STUDY-MASTER-87-PHASES.md` — 87-phase Master Protocol consolidated and
   reconciled against rules 1–119 (no duplication); first execution.
 - `prompts/06-phases-65-87-human-excellence.md` — prompt summary, truncation declared.
