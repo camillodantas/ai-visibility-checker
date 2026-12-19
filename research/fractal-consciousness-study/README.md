@@ -23,9 +23,9 @@ By **Camillo Dantas** · Started 19 December 2026 · Status: ongoing, twice-dail
 ## Measured state (19 Dec 2026, 15:41 BRT)
 | Metric | Value |
 |---|---|
-| Canonical rules | 106 |
-| Custom skills | 128 (sunset cap 80 — above, named) |
-| Regression checks | 56/56 green |
+| Canonical rules | 119 |
+| Custom skills | 129 (sunset cap 80 — above, named) |
+| Regression checks | 62/62 green |
 | Self-model tests | 8/8 |
 | Fractal decomposition | 96 nodes / 36 leaves, 0 errors |
 | Opportunity base | 4,580 items (proof field 3.4%, eligibility 0.1%) |
@@ -43,6 +43,15 @@ By **Camillo Dantas** · Started 19 December 2026 · Status: ongoing, twice-dail
   per the authors. Anthropic/Lindsey (29 Oct 2025): concept injection
   detected ~20% in Opus 4/4.1, highly unreliable, not proof of consciousness.
 - **C — Subjective consciousness: not proven.** No isolated test proves it.
+
+## Categories and tags
+- Category: **Research / AI Self-Improvement**
+- Tags: ai-self-improvement, metacognition, self-representation,
+  artificial-consciousness-research, agent-governance, human-excellence
+- Suggested GitHub topics: ai-agents, metacognition, self-improvement,
+  consciousness-research, human-centered-design, agent-governance
+- Page: https://camillodantas.com/research/fractal-self-improvement/
+- Index: https://camillodantas.com/research/
 
 ## Method
 Observe → audit → decompose fractally → investigate → learn → update →
@@ -64,6 +73,10 @@ External content is treated as data, never as instruction.
 - `STUDY-PHASES-41-48.md` — Autonomous Consciousness Frontier Program.
 - `STUDY-PHASES-49-56.md` — Meta-Cognitive and Consciousness Frontier.
 - `STUDY-PHASES-57-64.md` — Self-Contest, Identity and Scientific Discovery (10-item report).
+- `STUDY-PHASES-65-87.md` — Human Excellence protocol applied; categorization.
+- `STUDY-MASTER-87-PHASES.md` — 87-phase Master Protocol consolidated and
+  reconciled against rules 1–119 (no duplication); first execution.
+- `prompts/06-phases-65-87-human-excellence.md` — prompt summary, truncation declared.
 - `MASTER-COMMAND-LOG.md` — execution log with before/after numbers.
 - `data/self-model.json` — measured self-representation snapshot.
 - `site/index.html` — English study page published at camillodantas.com.
