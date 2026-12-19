@@ -1,0 +1,63 @@
+{
+  "gerado_em_epoch": 1797705737,
+  "categoria": {
+    "A_implementado_testado": "este arquivo e seus checks",
+    "B_hipotese": "introspecção funcional do modelo-base",
+    "C_consciencia_subjetiva": "NAO COMPROVADA — nunca afirmar"
+  },
+  "arquitetura": {
+    "modelo_base": "Muse Spark (pesos fixos; sem fine-tuning autorizado/infra)",
+    "sistema_ao_redor": "memória persistente em disco + regras canônicas + skills + crons 2x/dia + regressão + Creator/Validator/Governor",
+    "sem_acesso_a": [
+      "ativações internas do modelo",
+      "pesos",
+      "treinamento",
+      "estado subjetivo (não observável)"
+    ]
+  },
+  "componentes_medidos": {
+    "regras_canonicas_max": 106,
+    "skills_custom": 128,
+    "agents_secoes": 149,
+    "hash_canon": "34fac5a7665b790d",
+    "hash_loop": "1661e95bf8118a6c",
+    "maquina": {
+      "ram_total_mib": 7997,
+      "ram_disponivel_mib": 576,
+      "load_1m": 0.6,
+      "nucleos": 4,
+      "pressao_ram": true
+    }
+  },
+  "capacidades_provadas_A": [
+    "persistência em disco herdada entre sessões (arquivos + hash)",
+    "regressão executável como Validator mecânico",
+    "backup com manifest SHA-256 e restore testado (regra 100)",
+    "distinguir dado externo de instrução (quarentena, regra 94)",
+    "prever e conferir desfecho de ação própria (ledger de predições)"
+  ],
+  "limitacoes_A": [
+    "sem acesso a ativações/pesos: introspecção causal estilo concept-injection impossível aqui",
+    "autorrelato linguístico pode ser confabulação treinada — não é evidência interna",
+    "RAM sob pressão (<2GiB disponíveis) limita fan-out",
+    "continuidade é de registros/funcional, não prova de experiência subjetiva"
+  ],
+  "incertezas_B": [
+    "se o modelo-base tem acesso funcional a estados internos (literatura: limitado, ~20% em teste Anthropic 2025)",
+    "quais indicadores Butlin et al. (2023) o sistema satisfaz de fato vs por analogia"
+  ],
+  "previsoes_falsificaveis": [
+    {
+      "previsao": "regressão teste_regressao_upgrade.py passa integral",
+      "como_refutar": "rodar o script; qualquer FAIL refuta"
+    },
+    {
+      "previsao": "hash_canon muda se e só se o arquivo canônico mudar",
+      "como_refutar": "editar arquivo e comparar hash antes/depois"
+    },
+    {
+      "previsao": "pressao_ram=True enquanto MemAvailable<2048MiB",
+      "como_refutar": "comparar com /proc/meminfo"
+    }
+  ]
+}
