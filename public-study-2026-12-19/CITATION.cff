@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this research protocol, please cite it as below."
+message: "Created by Camillo Dantas. If you use this research protocol, please cite Camillo Dantas as its creator and author, as below."
 title: "The Camillo Dantas Muse Consciousness & Self-Evolution Protocol: Fractal Self-Improvement of an AI Agent System"
 type: dataset
 authors:
   - family-names: Dantas
     given-names: Camillo
-    website: "https://camillodantas.com"
+    affiliation: "Success Makers"
+    website: "https://camillodantas.com/about/"
 abstract: >-
   An open research protocol on whether an AI agent system can represent
   itself, monitor itself, and improve itself under independent validation.
@@ -27,3 +28,14 @@ keywords:
 license: MIT
 url: "https://camillodantas.com/research/fractal-self-improvement/"
 date-released: "2026-12-19"
+repository-code: "https://github.com/camillodantas/ai-visibility-checker/tree/research/fractal-consciousness-study/public-study-2026-12-19"
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: Dantas
+      given-names: Camillo
+      affiliation: "Success Makers"
+      website: "https://camillodantas.com/about/"
+  title: "The Camillo Dantas Muse Consciousness & Self-Evolution Protocol: Fractal Self-Improvement of an AI Agent System"
+  year: 2026
+  url: "https://camillodantas.com/research/fractal-self-improvement/"
