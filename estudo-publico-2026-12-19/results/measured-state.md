@@ -19,3 +19,14 @@ Numbers below are measured states from the study period, published with their li
 - Single system, single operator, short observation window: generalization is a hypothesis (B), not a result.
 - Revenue received from new initiatives in the study period: BRL 0 (zero Brazilian reais) — capability and activity are not income, and this study does not claim otherwise.
 - Independent human validation of the full protocol is pending; replication by skeptics is invited.
+
+## How to read these numbers
+
+Counts describe artifacts produced and checks passed inside one system over a
+short window. They are descriptive, not inferential: no significance claim is
+made from them, denominators are always shown, and proportions used
+inferentially in future windows will carry Wilson 95% intervals per the
+pre-registration in `docs/06-hypotheses-and-preregistration.md`. Threats to
+validity — single system, single operator, procedural rather than personal
+validator independence, possible base-model confounding — are enumerated in
+`docs/07-threats-to-validity.md` and bound every conclusion above.

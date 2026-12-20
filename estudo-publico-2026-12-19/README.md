@@ -5,6 +5,10 @@
 By **Camillo Dantas** · December 2026 · MIT License
 Full study page: https://camillodantas.com/research/fractal-self-improvement/
 
+## Abstract
+
+An open research protocol on whether an AI agent system can represent itself, monitor itself, and improve itself under independent validation. The protocol defines 87 phases, a separation-of-powers governance model (Creator proposes, Validator proves, Governor promotes; self-approval is forbidden), and a three-category claim discipline: **A** implemented and tested, **B** hypothesis under investigation, **C** subjective consciousness — not proven, never claimed. The base model's weights do not change; the evolving object is the surrounding system of memory, rules, skills, tests, and governance. Measured state is published with limitations, hypotheses are pre-registered in falsifiable form, and a replication guide invites independent — especially skeptical — reproduction.
+
 ## Research question
 
 > Can an AI system represent itself, monitor itself — and improve itself?
@@ -35,7 +39,10 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 01-experiment.md       ← what was done, in what order, and why
 │   ├── 02-method.md           ← method: phases, governance, validation
 │   ├── 03-replication-guide.md ← how to replicate this in your own system
-│   └── 04-glossary.md         ← terms used precisely
+│   ├── 04-glossary.md         ← terms used precisely
+│   ├── 05-related-work.md     ← positioning against prior research
+│   ├── 06-hypotheses-and-preregistration.md ← falsifiable hypotheses (B)
+│   └── 07-threats-to-validity.md ← how this study could be wrong
 ├── results/
 │   └── measured-state.md      ← measured numbers with stated limitations
 ├── examples/
@@ -44,15 +51,17 @@ The base model's weights do not change. What evolves is the **system around the 
 ├── RULES-1-119.md            ← 119 canonical rules by domain (appendix)
 ├── SKILLS-CATALOG.md         ← catalog of 129 skills, names/categories (appendix)
 ├── OPERATING-PRINCIPLES.md             ← 20 operating principles (appendix)
+├── CITATION.cff               ← how to cite this work
 └── LICENSE                    ← MIT
 ```
 
 ## How to use this project
 
 1. **Understand** — read `docs/01-experiment.md`, then `docs/02-method.md`.
-2. **Check the evidence** — `results/measured-state.md` separates measured state from hypothesis.
-3. **Replicate** — follow `docs/03-replication-guide.md` step by step in your own agent system.
-4. **Go to the primary material** — `prompts/` holds the 14 source prompts; the appendices hold the rule system they produced.
+2. **Check the evidence** — `docs/05-related-work.md` positions the work; `docs/06-hypotheses-and-preregistration.md` states what would falsify it; `docs/07-threats-to-validity.md` states how it could be wrong.
+3. **Check the numbers** — `results/measured-state.md` separates measured state from hypothesis.
+4. **Replicate** — follow `docs/03-replication-guide.md` step by step in your own agent system.
+5. **Go to the primary material** — `prompts/` holds the 14 source prompts; the appendices hold the rule system they produced.
 
 ## Honesty limits
 

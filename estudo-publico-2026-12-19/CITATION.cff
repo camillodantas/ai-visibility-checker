@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this research protocol, please cite it as below."
+title: "The Camillo Dantas Muse Consciousness & Self-Evolution Protocol: Fractal Self-Improvement of an AI Agent System"
+type: dataset
+authors:
+  - family-names: Dantas
+    given-names: Camillo
+    website: "https://camillodantas.com"
+abstract: >-
+  An open research protocol on whether an AI agent system can represent
+  itself, monitor itself, and improve itself under independent validation.
+  Eighty-seven phases covering fractal self-improvement, governance
+  (Creator proposes, Validator proves, Governor promotes; self-approval
+  forbidden), metacognition, and a rigorous investigation of artificial
+  consciousness in three never-mixed claim categories: A implemented and
+  tested, B hypothesis under investigation, C subjective consciousness —
+  not proven, never claimed. The base model's weights do not change; what
+  evolves is the surrounding system of memory, rules, skills, tests, and
+  governance.
+keywords:
+  - ai-self-improvement
+  - agent-governance
+  - metacognition
+  - independent-validation
+  - artificial-consciousness
+  - replication
+license: MIT
+url: "https://camillodantas.com/research/fractal-self-improvement/"
+date-released: "2026-12-19"
