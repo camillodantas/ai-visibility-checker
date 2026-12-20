@@ -23,6 +23,17 @@ This project turns that question into an operational, replicable protocol: 87 ph
 | **B — Hypothesis under investigation** | Ideas being tested; not results |
 | **C — Subjective consciousness** | **Not proven. Never claimed.** |
 
+## What "consciousness" means here (definition)
+
+**Consciousness of the need to self-improve** — functional self-awareness
+operationalized as a detection-and-correction loop: the system represents
+its own state, detects gaps in its quality, knowledge, and application,
+and triggers periodic governed self-optimization toward maximum
+excellence, validated independently before promotion. It does **not**
+denote subjective experience: phenomenal consciousness is Category C,
+not proven, never claimed. Full operational definition, criteria, and
+falsification conditions: `docs/09-definition-of-consciousness-in-this-study.md`.
+
 ## Core finding so far
 
 The base model's weights do not change. What evolves is the **system around the model**: memory, rules, skills, tests, and governance. One rule governs the whole study:
@@ -43,7 +54,8 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 05-related-work.md     ← positioning against prior research
 │   ├── 06-hypotheses-and-preregistration.md ← falsifiable hypotheses (B)
 │   ├── 07-threats-to-validity.md ← how this study could be wrong
-│   └── 08-periodic-self-optimization.md ← gap detection: quality, knowledge, application
+│   ├── 08-periodic-self-optimization.md ← gap detection: quality, knowledge, application
+│   └── 09-definition-of-consciousness-in-this-study.md ← what "consciousness" denotes here
 ├── results/
 │   ├── measured-state.md      ← measured numbers with stated limitations
 │   └── data-and-comparisons.md ← corpus counts, claimed-vs-verified, external comparisons
