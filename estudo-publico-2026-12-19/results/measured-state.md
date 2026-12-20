@@ -14,6 +14,10 @@ Numbers below are measured states from the study period, published with their li
 | Subjective consciousness | **Not proven; never claimed** | C |
 | Model weight change | None — evolution is in the surrounding system | A |
 
+Full counts, the claimed-vs-verified regression timeline, adversarial
+benchmark scores, and cited external comparisons are in
+`data-and-comparisons.md` in this folder.
+
 ## Limits
 
 - Single system, single operator, short observation window: generalization is a hypothesis (B), not a result.

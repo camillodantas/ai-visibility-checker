@@ -45,10 +45,11 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 07-threats-to-validity.md ← how this study could be wrong
 │   └── 08-periodic-self-optimization.md ← gap detection: quality, knowledge, application
 ├── results/
-│   └── measured-state.md      ← measured numbers with stated limitations
+│   ├── measured-state.md      ← measured numbers with stated limitations
+│   └── data-and-comparisons.md ← corpus counts, claimed-vs-verified, external comparisons
 ├── examples/
 │   └── governance-loop.md     ← worked example of one evolution cycle
-├── prompts/                   ← 14 categorized source prompts (primary material)
+├── prompts/                   ← 14 source prompts + analysis and improved v2 template (prompts/README.md)
 ├── RULES-1-119.md            ← 119 canonical rules by domain (appendix)
 ├── SKILLS-CATALOG.md         ← catalog of 129 skills, names/categories (appendix)
 ├── OPERATING-PRINCIPLES.md             ← 20 operating principles (appendix)
