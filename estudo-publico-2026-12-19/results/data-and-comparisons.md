@@ -10,7 +10,8 @@ never claimed.
 
 ## 1. Corpus quantification (counted 20 December 2026)
 
-Whitespace-token counts over the Markdown artifacts in this folder:
+Whitespace-token counts over the 29 Markdown artifacts existing before this
+analysis file, the prompt-improvement README, and doc 09 were added:
 
 | Component | Files | Words | Share of corpus |
 |---|---:|---:|---:|
