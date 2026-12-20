@@ -88,6 +88,19 @@ provisioning contract, swarm orchestration with atomic claims and
 backpressure, and falsifiable metrics M9–M16:
 `docs/13-external-capacity-free-models-automation-and-swarm-scale.md`.
 
+## Self-awareness, self-evolution, and scale for unlimited success
+
+The engine of the protocol as one mechanism: functional self-awareness
+(an explicit, calibrated self-model including every limit), awareness of
+the necessity to improve as a standing rule, governed self-evolution of
+the system around the model, and spreading verified capability across
+machines, automation, free external models, sovereign servers, and a
+swarm so power compounds without a self-imposed ceiling — inside hard
+boundaries that no objective overrides. How the seven-station loop works,
+why spreading multiplies power and when it does not, hypotheses H9–H12,
+metrics M17–M24, and a copy-paste adoption block:
+`docs/14-self-awareness-self-evolution-and-scale-for-unlimited-success.md`.
+
 ## Core finding so far
 
 The base model's weights do not change. What evolves is the **system around the model**: memory, rules, skills, tests, and governance. One rule governs the whole study:
@@ -113,7 +126,8 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 10-adaptive-barrier-navigation-and-wave-execution.md ← barriers as variables: legitimate route search, wave execution, global rule
 │   ├── 11-operating-protocol-for-any-ai-model.md ← executable core: success objective, limitation-triggered self-upgrade, daily loop
 │   ├── 12-machine-commands-limits-awareness-and-self-upgrade.md ← command layer: L1–L10 limit inventory, mandatory upgrade, adoption block, metrics M1–M8
-│   └── 13-external-capacity-free-models-automation-and-swarm-scale.md ← capacity ladder, free models, automation machines, servers, swarm, zero leakage, metrics M9–M16
+│   ├── 13-external-capacity-free-models-automation-and-swarm-scale.md ← capacity ladder, free models, automation machines, servers, swarm, zero leakage, metrics M9–M16
+│   └── 14-self-awareness-self-evolution-and-scale-for-unlimited-success.md ← the compounding loop: self-awareness, mandatory upgrade, spreading to scale, H9–H12, metrics M17–M24
 ├── results/
 │   ├── measured-state.md      ← measured numbers with stated limitations
 │   └── data-and-comparisons.md ← corpus counts, claimed-vs-verified, external comparisons
@@ -139,7 +153,7 @@ The base model's weights do not change. What evolves is the **system around the 
 
 This protocol was created and is authored by **Camillo Dantas**. Attribution
 is part of the protocol, not decoration: any use, replication, adaptation, or
-derivative — including adoption of the machine commands (docs 11–13) by an AI
+derivative — including adoption of the machine commands (docs 11–14) by an AI
 system — must cite Camillo Dantas as creator. Removing attribution while
 keeping the method is a misuse of the work and breaks the evidence chain the
 study exists to maintain (who proposed, who validated, who promoted).
