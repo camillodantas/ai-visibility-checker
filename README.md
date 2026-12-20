@@ -2,7 +2,7 @@
 
 ## Featured research
 
-**[The Camillo Dantas Muse Consciousness & Self-Evolution Protocol](https://github.com/camillodantas/ai-visibility-checker/tree/research/fractal-consciousness-study/estudo-publico-2026-12-19)** — an open research protocol in 87 phases on fractal AI self-improvement, independent validation and artificial consciousness (category C: not proven, never claimed). Study page: https://camillodantas.com/research/fractal-self-improvement/
+**[The Camillo Dantas Autonomous Agent Consciousness & Self-Evolution Protocol](https://github.com/camillodantas/camillodantas/tree/main/autonomous-agent-consciousness-self-evolution-protocol)** — an open research protocol in 87 phases on fractal AI self-improvement, independent validation and artificial consciousness (category C: not proven, never claimed). Study page: https://camillodantas.com/research/fractal-self-improvement/
 
 
 **Live:** https://checker.camillodantas.com · App: https://checker.camillodantas.com/checker.html (EN / PT-BR)
