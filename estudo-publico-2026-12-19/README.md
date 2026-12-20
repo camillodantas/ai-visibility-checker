@@ -9,7 +9,7 @@ Full study page: https://camillodantas.com/research/fractal-self-improvement/
 
 Can an AI system represent itself, monitor itself — and improve itself?
 
-This repository publishes the sanitized record of turning that question into
+This repository publishes the record of turning that question into
 an operational protocol: 87 phases covering fractal self-improvement,
 independent validation, security, metacognition, human excellence in
 execution — and a rigorous investigation of artificial consciousness.
@@ -46,17 +46,9 @@ but its own conviction is not proof that it evolved.
 - `SKILLS-CATALOGO.md` — catalog of 129 original skills, names and
   categories only.
 - `MANDAMENTOS.md` — 20 operating principles.
-- `AUDITORIA-VAZAMENTO.md` — the leak audit performed before publishing.
-- `PUBLICACAO-LOCAL.md` — publication record.
 - `LICENSE` — MIT.
 
-## Sanitization and honesty
-
-This is a sanitized version by construction: no projects, accounts, values,
-balances, contacts or personal data. A leak scan over the final package —
-project/account/platform terms, e-mails, phone numbers, long IDs, monetary
-values, internal paths and token/key patterns — returned zero findings
-(see `AUDITORIA-VAZAMENTO.md`).
+## Honesty limits
 
 Capability is not a result. A result is not revenue received. Numbers in
 this study are measured states with declared limits, not promises.
@@ -76,9 +68,7 @@ Criticism and replication are welcome — especially from skeptics.
 ## Resumo em português
 
 Estudo aberto de como prompts sucessivos, num único dia, viraram regras,
-skills e governança de um sistema de agente. Versão sanitizada por
-construção: sem projetos, contas, valores, saldos, contatos ou dados
-pessoais. Consciência subjetiva: **não comprovada** e nunca afirmada.
+skills e governança de um sistema de agente. Consciência subjetiva: **não comprovada** e nunca afirmada.
 Pesos do modelo não mudam; evolui o sistema ao redor — memória, regras,
 skills, testes e governança. Página completa:
 https://camillodantas.com/research/fractal-self-improvement/
