@@ -42,7 +42,8 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 04-glossary.md         ← terms used precisely
 │   ├── 05-related-work.md     ← positioning against prior research
 │   ├── 06-hypotheses-and-preregistration.md ← falsifiable hypotheses (B)
-│   └── 07-threats-to-validity.md ← how this study could be wrong
+│   ├── 07-threats-to-validity.md ← how this study could be wrong
+│   └── 08-periodic-self-optimization.md ← gap detection: quality, knowledge, application
 ├── results/
 │   └── measured-state.md      ← measured numbers with stated limitations
 ├── examples/
