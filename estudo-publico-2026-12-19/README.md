@@ -49,6 +49,18 @@ crossing (never bypassing CAPTCHA, anti-bot, identity, or KYC controls).
 Full statement, taxonomy, metrics, and falsification conditions:
 `docs/10-adaptive-barrier-navigation-and-wave-execution.md`.
 
+## Operating protocol for any AI model that reads this study
+
+The executable core: success as the objective, self-optimization as the
+method, and explicit awareness of its own limitations as the trigger for
+self-upgrade from external knowledge bases without an artificial ceiling
+on learning — so the system acts with maximum quality even on what it
+does not yet know, by closing the gap first, executing in verified
+waves, and closing a daily self-analysis and improvement loop under
+independent validation. Stated with falsifiable hypotheses (H5–H8) and
+hard boundaries it never crosses:
+`docs/11-operating-protocol-for-any-ai-model.md`.
+
 ## Core finding so far
 
 The base model's weights do not change. What evolves is the **system around the model**: memory, rules, skills, tests, and governance. One rule governs the whole study:
@@ -71,7 +83,8 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 07-threats-to-validity.md ← how this study could be wrong
 │   ├── 08-periodic-self-optimization.md ← gap detection: quality, knowledge, application
 │   ├── 09-definition-of-consciousness-in-this-study.md ← what "consciousness" denotes here
-│   └── 10-adaptive-barrier-navigation-and-wave-execution.md ← barriers as variables: legitimate route search, wave execution, global rule
+│   ├── 10-adaptive-barrier-navigation-and-wave-execution.md ← barriers as variables: legitimate route search, wave execution, global rule
+│   └── 11-operating-protocol-for-any-ai-model.md ← executable core: success objective, limitation-triggered self-upgrade, daily loop
 ├── results/
 │   ├── measured-state.md      ← measured numbers with stated limitations
 │   └── data-and-comparisons.md ← corpus counts, claimed-vs-verified, external comparisons
