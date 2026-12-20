@@ -6,7 +6,7 @@ You can replicate this protocol in any agent system with persistent memory and f
 
 - An agent with persistent files/memory across sessions.
 - A way to run tests or checklists deterministically (scripts are enough).
-- Separation of roles: at minimum, a creator context and a validator context that does not share the creator's conviction.
+- Separation of roles: at minimum, a creator context and a validator context that is not anchored in the creator's assumptions.
 
 ## Steps
 
@@ -28,4 +28,4 @@ You can replicate this protocol in any agent system with persistent memory and f
 
 ## Reporting your replication
 
-Publish: baseline, proposals, validator evidence, promotion decisions, and measured deltas with denominators. Skeptical replication is the most valuable kind.
+Publish the baseline, proposals, validator evidence, promotion decisions, and measured deltas with denominators. Skeptical replication is the most valuable kind.

@@ -1,6 +1,6 @@
 # Example — One Governance Loop
 
-A worked, generic example of the Creator → Validator → Governor cycle.
+A generic worked example of the Creator → Validator → Governor cycle.
 
 ## 1. Observe
 The validator's regression run shows a recurring error class: the system repeats a mistake it had already recorded a lesson for.
@@ -11,7 +11,7 @@ The validator's regression run shows a recurring error class: the system repeats
 ## 3. Validator tests
 - Runs the regression suite with the check enabled: repeat-error cases now pass.
 - Adversarial test: tries to bypass the check with reworded actions; two bypasses found and reported.
-- Creator revises; validator re-tests: bypasses closed, no regressions elsewhere (82/82).
+- Creator revises; validator retests: bypasses closed, no regressions elsewhere (82/82).
 
 ## 4. Governor decides
 Evidence: measured improvement, reversible (check can be disabled), no category mixing. **Promoted**, with date and evidence recorded.

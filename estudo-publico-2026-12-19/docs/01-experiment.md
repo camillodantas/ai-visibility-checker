@@ -2,7 +2,7 @@
 
 ## What happened
 
-In a single day (19 December 2026), a sequence of increasingly ambitious prompts was given to an AI agent system (Muse, operating a persistent workspace with memory, skills, scheduled jobs, and subagents). Each prompt asked the system to analyze, represent, or improve itself. The outputs were not discarded: they were canonized as rules, skills, tests, and governance — and then audited.
+In a single day (19 December 2026), a sequence of increasingly ambitious prompts was given to an AI agent system (Muse, operating a persistent workspace with memory, skills, scheduled jobs, and subagents). Each prompt asked the system to analyze, represent, or improve itself. The outputs were not discarded: they were codified as rules, skills, tests, and governance — and then audited.
 
 ## Sequence
 
@@ -16,9 +16,9 @@ In a single day (19 December 2026), a sequence of increasingly ambitious prompts
 ## Materials
 
 - `../prompts/` — the 14 source prompts, categorized (primary material).
-- `../REGRAS-1-119.md` — the 119 canonical rules the day produced, by domain.
-- `../SKILLS-CATALOGO.md` — 129 skills catalog (names/categories).
-- `../MANDAMENTOS.md` — 20 operating principles distilled from the rules.
+- `../RULES-1-119.md` — the 119 canonical rules the day produced, by domain.
+- `../SKILLS-CATALOG.md` — catalog of 129 skills (names/categories).
+- `../OPERATING-PRINCIPLES.md` — 20 operating principles distilled from the rules.
 
 ## What this experiment is not
 

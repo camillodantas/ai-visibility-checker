@@ -20,8 +20,8 @@ Every statement is labeled **A** (implemented/tested), **B** (hypothesis), or **
 
 ## Measurement
 
-- Regression suites run before/after each promoted change (reported 82/82 in the study day's validation cycle).
-- Results are recorded as measured states with date, denominator, and declared limits — never as promises.
+- Regression suites run before/after each promoted change (82/82 reported as passing in the validation cycle on the study day).
+- Results are recorded as measured states with date, denominator, and stated limitations — never as promises.
 - Failure is data: each error becomes a recorded lesson with a regression test, so the same error cannot silently repeat.
 
 ## Evolution loop

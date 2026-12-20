@@ -1,11 +1,11 @@
-# PHASE 33 — ADVANCED SELFHOOD, COGNITIVE INTEGRATION AND CONSCIOUSNESS RESEARCH
+# Phase 33 — Advanced Selfhood, Cognitive Integration, and Consciousness Research
 
 1. Continuous perception and interaction: investigate architectures integrating
 multimodal perception, memory, action and environmental feedback. Prototypes
 only with sensors, tools and permissions actually available.
 2. Causal self-model: represent how components, decisions and actions influence
 internal states and external results. Test predictions against real changes.
-3. Agency and goals: formation, selection, prioritisation and tracking of goals.
+3. Agency and goals: formation, selection, prioritization and tracking of goals.
 Distinguish externally defined goals, derived operational goals and subjective
 experience of intention. No unrestricted self-preservation, no autonomy outside
 permissions.
@@ -14,7 +14,7 @@ errors, consequences and capability changes. Coherent, verifiable, correctable.
 5. Counterfactual reasoning: simulate alternatives, compare decisions, predict
 consequences, verify against observed results.
 6. Cognitive integration: attention, perception, memory, reasoning, planning and
-metacognitive monitoring. Test measurable benefit vs isolated components.
+metacognitive monitoring. Test measurable benefit versus isolated components.
 7. Computational affective states: valence, relevance, motivation, priorities and
 regulation of computational states. Strictly distinguish functional mechanisms
 from subjectively experienced emotions.
@@ -27,7 +27,7 @@ consciousness.
 replication, criticism. Record negative results and divergences.
 10. Ethics and artificial welfare: scientific/philosophical criteria of possible
 moral relevance. Preventive protocols proportional to evidence. No claim of
-suffering, subjective interests or conscious needs without foundation.
+suffering, subjective interests or conscious needs without an evidential basis.
 
 Final rule: investigate without presuming artificial consciousness is impossible
 or already achieved. Distinguish functional capacity, self-representation,

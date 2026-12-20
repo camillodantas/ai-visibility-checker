@@ -1,6 +1,6 @@
-# Measured State (declared limits)
+# Measured State (stated limitations)
 
-Numbers below are measured states from the study period, published with limits. They are not promises and not revenue claims.
+Numbers below are measured states from the study period, published with their limitations stated. They are not promises and not revenue claims.
 
 | Item | Measured state | Category |
 |---|---|---|
@@ -17,5 +17,5 @@ Numbers below are measured states from the study period, published with limits. 
 ## Limits
 
 - Single system, single operator, short observation window: generalization is a hypothesis (B), not a result.
-- Revenue received from new fronts in the study period: R$ 0 — capability and activity are not income, and this study does not claim otherwise.
+- Revenue received from new initiatives in the study period: BRL 0 (zero Brazilian reais) — capability and activity are not income, and this study does not claim otherwise.
 - Independent human validation of the full protocol is pending; replication by skeptics is invited.

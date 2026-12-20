@@ -34,16 +34,16 @@ The base model's weights do not change. What evolves is the **system around the 
 ├── docs/
 │   ├── 01-experiment.md       ← what was done, in what order, and why
 │   ├── 02-method.md           ← method: phases, governance, validation
-│   ├── 03-replication-guide.md← how to replicate this in your own system
+│   ├── 03-replication-guide.md ← how to replicate this in your own system
 │   └── 04-glossary.md         ← terms used precisely
 ├── results/
-│   └── measured-state.md      ← measured numbers with declared limits
+│   └── measured-state.md      ← measured numbers with stated limitations
 ├── examples/
 │   └── governance-loop.md     ← worked example of one evolution cycle
 ├── prompts/                   ← 14 categorized source prompts (primary material)
-├── REGRAS-1-119.md            ← 119 canonical rules by domain (appendix)
-├── SKILLS-CATALOGO.md         ← catalog of 129 skills, names/categories (appendix)
-├── MANDAMENTOS.md             ← 20 operating principles (appendix)
+├── RULES-1-119.md            ← 119 canonical rules by domain (appendix)
+├── SKILLS-CATALOG.md         ← catalog of 129 skills, names/categories (appendix)
+├── OPERATING-PRINCIPLES.md             ← 20 operating principles (appendix)
 └── LICENSE                    ← MIT
 ```
 
@@ -56,10 +56,10 @@ The base model's weights do not change. What evolves is the **system around the 
 
 ## Honesty limits
 
-Capability is not a result. A result is not revenue received. Numbers here are measured states with declared limits, not promises. Criticism and replication are welcome — especially from skeptics.
+Capability is not a result. A result is not revenue received. Numbers here are measured states with stated limitations, not promises. Criticism and replication are welcome — especially from skeptics.
 
-## Resumo em português
+## Summary
 
-Projeto de pesquisa aberto: um sistema de agente pode se representar, se monitorar e se melhorar sob validação independente? Consciência subjetiva: **não comprovada** e nunca afirmada. Pesos do modelo não mudam; evolui o sistema ao redor — memória, regras, skills, testes e governança. Comece por `docs/01-experiment.md`; replique com `docs/03-replication-guide.md`.
+An open research project: can an agent system represent itself, monitor itself, and improve itself under independent validation? Subjective consciousness is **not proven** and is never claimed. The model's weights do not change; what evolves is the system around it — memory, rules, skills, tests, and governance. Start with `docs/01-experiment.md`; replicate the protocol with `docs/03-replication-guide.md`.
 
 Tags: ai-self-improvement, agent-governance, metacognition, prompt-engineering, skills, rules.
