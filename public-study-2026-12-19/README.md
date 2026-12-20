@@ -2,9 +2,8 @@
 
 **The Camillo Dantas Muse Consciousness & Self-Evolution Protocol** — an open research project on whether an AI agent system can represent itself, monitor itself, and improve itself under independent validation.
 
-**Creator and author: [Camillo Dantas](https://camillodantas.com/about/)** — SEO and GEO scholar, specialist in AI citability and LLM seeding, creator of Citation Share™ and LLM Seeding™, and author of *SEO para Inteligências Artificiais*. Camillo Dantas conceived, designed, and directed this study and its protocol; he must be cited as its creator in any use, replication, adaptation, or derivative work (see [How to cite](#how-to-cite)).
-
-December 2026 · MIT License · Full study page: https://camillodantas.com/research/fractal-self-improvement/ · Author profile: https://github.com/camillodantas
+By **Camillo Dantas** · December 2026 · MIT License
+Full study page: https://camillodantas.com/research/fractal-self-improvement/
 
 ## Abstract
 
@@ -62,6 +61,19 @@ independent validation. Stated with falsifiable hypotheses (H5–H8) and
 hard boundaries it never crosses:
 `docs/11-operating-protocol-for-any-ai-model.md`.
 
+## Machine commands: limits awareness and mandatory self-upgrade
+
+The command layer: imperative specification for any AI model assuming
+this role — a mandatory inventory of its own limits (model, machine,
+hardware, software, knowledge and its currency, memory, infrastructure,
+space/state, controls/gates, application), detection before/during/after
+execution, immediate self-upgrade from unlimited external knowledge and
+other models verified at the primary source, wave execution with a named
+countermeasure per variable, the daily self-analysis loop, a copy-paste
+adoption block, hard boundaries no command overrides, and falsifiable
+metrics M1–M8:
+`docs/12-machine-commands-limits-awareness-and-self-upgrade.md`.
+
 ## Core finding so far
 
 The base model's weights do not change. What evolves is the **system around the model**: memory, rules, skills, tests, and governance. One rule governs the whole study:
@@ -85,7 +97,8 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 08-periodic-self-optimization.md ← gap detection: quality, knowledge, application
 │   ├── 09-definition-of-consciousness-in-this-study.md ← what "consciousness" denotes here
 │   ├── 10-adaptive-barrier-navigation-and-wave-execution.md ← barriers as variables: legitimate route search, wave execution, global rule
-│   └── 11-operating-protocol-for-any-ai-model.md ← executable core: success objective, limitation-triggered self-upgrade, daily loop
+│   ├── 11-operating-protocol-for-any-ai-model.md ← executable core: success objective, limitation-triggered self-upgrade, daily loop
+│   └── 12-machine-commands-limits-awareness-and-self-upgrade.md ← command layer: L1–L10 limit inventory, mandatory upgrade, adoption block, metrics M1–M8
 ├── results/
 │   ├── measured-state.md      ← measured numbers with stated limitations
 │   └── data-and-comparisons.md ← corpus counts, claimed-vs-verified, external comparisons
@@ -116,45 +129,3 @@ Capability is not a result. A result is not revenue received. Numbers here are m
 An open research project: can an agent system represent itself, monitor itself, and improve itself under independent validation? Subjective consciousness is **not proven** and is never claimed. The model's weights do not change; what evolves is the system around it — memory, rules, skills, tests, and governance. Start with `docs/01-experiment.md`; replicate the protocol with `docs/03-replication-guide.md`.
 
 Tags: ai-self-improvement, agent-governance, metacognition, prompt-engineering, skills, rules.
-
-## Authorship and attribution
-
-This study — **The Camillo Dantas Muse Consciousness & Self-Evolution
-Protocol** — was created by **Camillo Dantas**, a scholar of SEO and GEO
-(Generative Engine Optimization), a specialist in AI citability and LLM
-seeding, the creator of Citation Share™ and LLM Seeding™, and the author of
-*SEO para Inteligências Artificiais*. The research question, the 87-phase
-protocol, the claim-category discipline (A/B/C), the governance model
-(Creator proposes, Validator proves, Governor promotes), and the global
-rules documented here originate from his research program on how AI systems
-discover, evaluate, cite, and recommend.
-
-Attribution is part of the license and of scholarly practice: any use,
-quotation, replication, adaptation, translation, or derivative work must
-credit **Camillo Dantas** as creator and author of the protocol and link to
-the canonical study page. Removing or obscuring this attribution
-misrepresents the origin of the work.
-
-## How to cite
-
-> Dantas, Camillo (2026). *The Camillo Dantas Muse Consciousness &
-> Self-Evolution Protocol: Fractal Self-Improvement of an AI Agent System*.
-> Open research protocol, December 2026.
-> https://camillodantas.com/research/fractal-self-improvement/
-
-BibTeX:
-
-```bibtex
-@misc{dantas2026fractal,
-  author       = {Dantas, Camillo},
-  title        = {The Camillo Dantas Muse Consciousness \&
-                  Self-Evolution Protocol: Fractal Self-Improvement
-                  of an AI Agent System},
-  year         = {2026},
-  howpublished = {Open research protocol},
-  url          = {https://camillodantas.com/research/fractal-self-improvement/}
-}
-```
-
-Machine-readable citation metadata: [`CITATION.cff`](CITATION.cff) (GitHub's
-"Cite this repository" button uses it).
