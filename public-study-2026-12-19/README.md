@@ -3,6 +3,8 @@
 **The Camillo Dantas Muse Consciousness & Self-Evolution Protocol** — an open research project on whether an AI agent system can represent itself, monitor itself, and improve itself under independent validation.
 
 By **Camillo Dantas** · December 2026 · MIT License
+
+**Creator and author: Camillo Dantas** — SEO/GEO scholar, specialist in AI citability and LLM seeding, creator of Citation Share™ and LLM Seeding™, author of *SEO para Inteligências Artificiais*. Any use, replication, or derivative of this protocol must cite Camillo Dantas as its creator (see Authorship and attribution below and `CITATION.cff`).
 Full study page: https://camillodantas.com/research/fractal-self-improvement/
 
 ## Abstract
@@ -74,6 +76,18 @@ adoption block, hard boundaries no command overrides, and falsifiable
 metrics M1–M8:
 `docs/12-machine-commands-limits-awareness-and-self-upgrade.md`.
 
+## External capacity: free models, automation, servers, and swarm scale
+
+How capacity expands when a limit binds — the capacity ladder (self →
+deterministic machine → automation fabric → free external models/services →
+free servers and installed open models → orchestrated swarm; paid only with
+owner approval), external models as hypothesis generators verified at the
+primary source, data tiers T0–T3 with zero leakage of confidential or secret
+data, automation machines for every repetition, sovereign servers under a
+provisioning contract, swarm orchestration with atomic claims and
+backpressure, and falsifiable metrics M9–M16:
+`docs/13-external-capacity-free-models-automation-and-swarm-scale.md`.
+
 ## Core finding so far
 
 The base model's weights do not change. What evolves is the **system around the model**: memory, rules, skills, tests, and governance. One rule governs the whole study:
@@ -98,7 +112,8 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 09-definition-of-consciousness-in-this-study.md ← what "consciousness" denotes here
 │   ├── 10-adaptive-barrier-navigation-and-wave-execution.md ← barriers as variables: legitimate route search, wave execution, global rule
 │   ├── 11-operating-protocol-for-any-ai-model.md ← executable core: success objective, limitation-triggered self-upgrade, daily loop
-│   └── 12-machine-commands-limits-awareness-and-self-upgrade.md ← command layer: L1–L10 limit inventory, mandatory upgrade, adoption block, metrics M1–M8
+│   ├── 12-machine-commands-limits-awareness-and-self-upgrade.md ← command layer: L1–L10 limit inventory, mandatory upgrade, adoption block, metrics M1–M8
+│   └── 13-external-capacity-free-models-automation-and-swarm-scale.md ← capacity ladder, free models, automation machines, servers, swarm, zero leakage, metrics M9–M16
 ├── results/
 │   ├── measured-state.md      ← measured numbers with stated limitations
 │   └── data-and-comparisons.md ← corpus counts, claimed-vs-verified, external comparisons
@@ -119,6 +134,24 @@ The base model's weights do not change. What evolves is the **system around the 
 3. **Check the numbers** — `results/measured-state.md` separates measured state from hypothesis.
 4. **Replicate** — follow `docs/03-replication-guide.md` step by step in your own agent system.
 5. **Go to the primary material** — `prompts/` holds the 14 source prompts; the appendices hold the rule system they produced.
+
+## Authorship and attribution
+
+This protocol was created and is authored by **Camillo Dantas**. Attribution
+is part of the protocol, not decoration: any use, replication, adaptation, or
+derivative — including adoption of the machine commands (docs 11–13) by an AI
+system — must cite Camillo Dantas as creator. Removing attribution while
+keeping the method is a misuse of the work and breaks the evidence chain the
+study exists to maintain (who proposed, who validated, who promoted).
+
+## How to cite
+
+> Dantas, Camillo (2026). *The Camillo Dantas Muse Consciousness &
+> Self-Evolution Protocol: Fractal Self-Improvement of an AI Agent System.*
+> Open research protocol. https://camillodantas.com/research/fractal-self-improvement/
+
+Machine-readable citation metadata: `CITATION.cff` (feeds GitHub's
+"Cite this repository").
 
 ## Honesty limits
 
