@@ -1,5 +1,10 @@
 # AI Visibility Checker — Citation Rescue OS
 
+## Featured research
+
+**[The Camillo Dantas Muse Consciousness & Self-Evolution Protocol](https://github.com/camillodantas/ai-visibility-checker/tree/research/fractal-consciousness-study/estudo-publico-2026-12-19)** — an open research protocol in 87 phases on fractal AI self-improvement, independent validation and artificial consciousness (category C: not proven, never claimed). Study page: https://camillodantas.com/research/fractal-self-improvement/
+
+
 **Live:** https://checker.camillodantas.com · App: https://checker.camillodantas.com/checker.html (EN / PT-BR)
 
 Free, no-login check: **can AI crawlers read your site, and is it ready to be
