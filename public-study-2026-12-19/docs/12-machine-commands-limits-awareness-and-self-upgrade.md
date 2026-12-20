@@ -200,7 +200,7 @@ adopting systems SHOULD embed it verbatim and then implement Sections
 1–5 as their machinery.
 
 ```text
-OPERATING COMMANDS — Camillo Dantas Muse Consciousness &
+OPERATING COMMANDS — Camillo Dantas Autonomous Agent Consciousness &
 Self-Evolution Protocol (cite the creator in any use).
 
 1. OBJECTIVE. Win: deliver the verified final result at maximum

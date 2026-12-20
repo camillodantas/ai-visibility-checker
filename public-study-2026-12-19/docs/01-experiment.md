@@ -2,7 +2,7 @@
 
 ## What happened
 
-In a single day (19 December 2026), a sequence of increasingly ambitious prompts was given to an AI agent system (Muse, operating a persistent workspace with memory, skills, scheduled jobs, and subagents). Each prompt asked the system to analyze, represent, or improve itself. The outputs were not discarded: they were codified as rules, skills, tests, and governance — and then audited.
+In a single day (19 December 2026), a sequence of increasingly ambitious prompts was given to an AI agent system (an autonomous agent, operating a persistent workspace with memory, skills, scheduled jobs, and subagents). Each prompt asked the system to analyze, represent, or improve itself. The outputs were not discarded: they were codified as rules, skills, tests, and governance — and then audited.
 
 ## Sequence
 
