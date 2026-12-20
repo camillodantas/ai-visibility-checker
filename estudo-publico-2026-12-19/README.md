@@ -34,6 +34,21 @@ denote subjective experience: phenomenal consciousness is Category C,
 not proven, never claimed. Full operational definition, criteria, and
 falsification conditions: `docs/09-definition-of-consciousness-in-this-study.md`.
 
+## Global rule: barriers are variables, not verdicts
+
+The system learns to work by perfecting itself in every dimension that
+affects the result. When execution is blocked, a barrier is never the final
+answer: it is modelled by class (knowledge gap, capability limit, route
+failure, access gate, hard constraint), legitimate alternative routes are
+searched, and work is planned in verified waves so the system's own
+limitations cannot contaminate the final result. Every variable that could
+damage the perfection of the outcome gets a named countermeasure, and
+solutions are created autonomously toward maximum real-world success —
+inside law, platform rules, and owner gates, which no barrier authorises
+crossing (never bypassing CAPTCHA, anti-bot, identity, or KYC controls).
+Full statement, taxonomy, metrics, and falsification conditions:
+`docs/10-adaptive-barrier-navigation-and-wave-execution.md`.
+
 ## Core finding so far
 
 The base model's weights do not change. What evolves is the **system around the model**: memory, rules, skills, tests, and governance. One rule governs the whole study:
@@ -55,7 +70,8 @@ The base model's weights do not change. What evolves is the **system around the 
 │   ├── 06-hypotheses-and-preregistration.md ← falsifiable hypotheses (B)
 │   ├── 07-threats-to-validity.md ← how this study could be wrong
 │   ├── 08-periodic-self-optimization.md ← gap detection: quality, knowledge, application
-│   └── 09-definition-of-consciousness-in-this-study.md ← what "consciousness" denotes here
+│   ├── 09-definition-of-consciousness-in-this-study.md ← what "consciousness" denotes here
+│   └── 10-adaptive-barrier-navigation-and-wave-execution.md ← barriers as variables: legitimate route search, wave execution, global rule
 ├── results/
 │   ├── measured-state.md      ← measured numbers with stated limitations
 │   └── data-and-comparisons.md ← corpus counts, claimed-vs-verified, external comparisons
