@@ -1,0 +1,2 @@
+# Prompt 11 — Supreme Mission: Autonomous Money-and-Asset System (audit)
+Received 19 Dec 2026. Audit before building: inventory real capability vs paper capability, autonomy matrix by operation, governance with planner/executor/independent verifier separation, adversarial scenarios, sovereign metric = net money actually received and available. Audit and proposal only; no implementation without explicit authorization.
