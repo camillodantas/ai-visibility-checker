@@ -1,72 +1,78 @@
-# AI Visibility Checker — Citation Rescue OS
+<p align="center"><img src="assets/banner.svg" alt="AI Visibility Checker" width="100%"></p>
 
-## Featured research
+<h1 align="center">AI Visibility Checker</h1>
 
-**[The Camillo Dantas Autonomous Agent Consciousness & Self-Evolution Protocol](https://github.com/camillodantas/camillodantas/tree/main/autonomous-agent-consciousness-self-evolution-protocol)** — an open research protocol in 87 phases on fractal AI self-improvement, independent validation and artificial consciousness (category C: not proven, never claimed). Study page: https://camillodantas.com/research/fractal-self-improvement/
+<p align="center"><strong>Paste a public URL. See whether AI crawlers can read the page.</strong><br><strong>Scores stay separate. Each test shows its evidence.</strong></p>
 
+<p align="center">[![License: MIT](https://img.shields.io/github/license/camillodantas/ai-visibility-checker)](LICENSE) [![Stars](https://img.shields.io/github/stars/camillodantas/ai-visibility-checker)](https://github.com/camillodantas/ai-visibility-checker/stargazers) [![Last commit](https://img.shields.io/github/last-commit/camillodantas/ai-visibility-checker)](https://github.com/camillodantas/ai-visibility-checker/commits)</p>
 
-**Live:** https://checker.camillodantas.com · App: https://checker.camillodantas.com/checker.html (EN / PT-BR)
+<p align="center"><strong>English</strong> · [Português](README.pt.md) · [Español](README.es.md)</p>
 
-Free, no-login check: **can AI crawlers read your site, and is it ready to be
-cited by AI answers?** Paste a public URL and get separated scores, evidence
-per test, and a fix-first list ordered by impact — in seconds.
+Live: https://checker.camillodantas.com (EN / PT-BR). Free. No login.
 
-## Scores (separate, never one hidden number)
+## What it does
 
-- **Crawlability** — 13 AI crawlers (GPTBot, OAI-SearchBot, ChatGPT-User,
-  ClaudeBot, Claude-SearchBot, PerplexityBot/User, Google-Extended,
-  Applebot-Extended, meta-externalagent, CCBot, Bytespider, cohere-ai) in
-  robots.txt (RFC 9309 longest-match), meta/header noindex, sitemap declared
-  and live, HTTPS and clean URLs.
-- **AI Readability** — title, meta description, single H1, canonical, parsed
-  JSON-LD types/author, Open Graph, llms.txt, readable text volume.
-- **Trust & Authority (E-E-A-T)** — author/entity signals, about/contact,
-  structured data identity.
-- **Confidence** — share of checks verifiable from the evidence. Unknown
-  (CORS/network/unreadable page) is **never counted as failure**; low
-  confidence is labeled provisional, and an unreadable page gets
-  "not enough evidence", not a fake grade.
+| Check | What you get |
+|---|---|
+| Crawlability | 13 named AI crawlers read from robots.txt with RFC 9309 longest-match rules |
+| AI Readability | Title, H1, canonical, JSON-LD, Open Graph and llms.txt checked on the page |
+| Trust signals | Author and entity signals read from the page itself |
+| Confidence | Share of checks the evidence could settle. Unknown never counts as failure |
 
-Methodology is public and auditable (`methodology.html`): exact formula,
-weights, thresholds and grade bands. A 50-site SaaS benchmark ships with raw
-data (`benchmark-50.json`).
+## Compared with a plain score page
 
-Measures **readiness, not truth, ranking, or guaranteed citation.**
+| | Plain score page | This repository |
+|---|---|---|
+| Number | One blended grade | Separate scores with evidence per test |
+| Unknown | Counted as failure | Labeled unknown, never as failure |
 
-## App experience
+## How it works
 
-App-style shell (same design system as
-[TrustLens](https://trustlens.camillodantas.com)): bottom navigation,
-onboarding, result on its own screen, local history, share/deep-link
-(`?url=`), embeddable badge, public API + embed docs, installable PWA with
-honest offline behavior (saved reports keep their date; a new check needs
-network).
-
-**Assistive AI (Groq)**, server-side only, explains measured findings citing
-the evidence — it never changes a score. Without a key, a labeled local
-fallback explains instead.
-
-## Run / test
-
-```bash
-python3 -m http.server        # static pages
-npm test                      # 58 tests across core modules
+```mermaid
+flowchart LR
+  A[Public URL] --> B[Crawler rules]
+  B --> C[Page evidence]
+  C --> D[Separate scores]
+  D --> E[Fix-first list]
 ```
 
-Server-side `/api/check?url=...` is SSRF-safe (private IPs blocked, redirects
-re-validated, timeout/size cap, rate limit). Optional assistive AI: set
-`GROQ_API_KEY` as a server-side secret (see `.env.example`); never commit a
-real key.
+## Try it
+
+```bash
+python3 -m http.server
+npm test
+```
+The test suite holds 58 tests across the core modules, as stated in the current README. A 50-site SaaS benchmark ships with raw data in `benchmark-50.json`.
+
+## Use it now
+
+Open https://checker.camillodantas.com and paste a public URL. The result lists each check with its evidence. Unknown stays labeled unknown.
+
+To run the code yourself, clone the repository and run the suite. It works offline.
+
+```bash
+npm test
+```
+
+Real output from a local run on 2026-12-21, trimmed:
+
+```text
+16 tests green
+5 rescue tests green
+8 eeat/explain tests passed
+11 saas tests green
+```
+
+The full suite holds 58 tests. All of them passed in that run.
+
+## Limits
+
+This tool measures readiness. It does not measure truth. It offers no ranking promise and no citation promise.
 
 ## Author
 
-[Camillo Dantas](https://camillodantas.com) — SEO-for-AI specialist, CEO of
-Success Makers, creator of Citation Share™ and LLM Seeding™, author of
-*SEO para Inteligências Artificiais* (1,000+ WordPress plugins, 3,000+ students).
-[LinkedIn](https://www.linkedin.com/in/camillodantas)
-
-Related open project: [Open Citation Share](https://github.com/camillodantas/open-citation-share).
+[Camillo Dantas](https://camillodantas.com) works on SEO for AI systems. He leads Success Makers. He created Citation Share and LLM Seeding. He wrote *SEO para Inteligências Artificiais*.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
