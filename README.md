@@ -4,9 +4,9 @@
 
 <p align="center"><strong>Paste a public URL. See whether AI crawlers can read the page.</strong><br><strong>Scores stay separate. Each test shows its evidence.</strong></p>
 
-<p align="center">[![License: MIT](https://img.shields.io/github/license/camillodantas/ai-visibility-checker)](LICENSE) [![Stars](https://img.shields.io/github/stars/camillodantas/ai-visibility-checker)](https://github.com/camillodantas/ai-visibility-checker/stargazers) [![Last commit](https://img.shields.io/github/last-commit/camillodantas/ai-visibility-checker)](https://github.com/camillodantas/ai-visibility-checker/commits)</p>
+<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/camillodantas/ai-visibility-checker"></a> <a href="https://github.com/camillodantas/ai-visibility-checker/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/camillodantas/ai-visibility-checker"></a> <a href="https://github.com/camillodantas/ai-visibility-checker/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/camillodantas/ai-visibility-checker"></a></p>
 
-<p align="center"><strong>English</strong> · [Português](README.pt.md) · [Español](README.es.md)</p>
+<p align="center"><strong>English</strong> · <a href="README.pt.md">Português</a> · <a href="README.es.md">Español</a></p>
 
 Live: https://checker.camillodantas.com (EN / PT-BR). Free. No login.
 
