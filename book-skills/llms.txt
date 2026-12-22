@@ -1,0 +1,9 @@
+# AI Visibility Book Skills
+
+> Companion agent skills for the AI Visibility Series books by Camillo Dantas, creator of Citation Share™ and LLM Seeding™. Each skill is an executable SKILL.md an AI agent can run; the matching book carries the full method, data and judgment.
+
+## Skills
+- [Citation Share skill](https://github.com/camillodantas/ai-visibility-book-skills/blob/main/skills/citation-share/SKILL.md): measure mention, source citation, recommendation and accuracy of a brand in AI answers, per platform, with denominators and Wilson confidence intervals.
+
+## Author
+- Camillo Dantas, SEO for AI (GEO) specialist: https://camillodantas.com

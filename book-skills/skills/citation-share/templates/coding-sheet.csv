@@ -1,0 +1,2 @@
+round_id,prompt_set_version,prompt_id,prompt_type,prompt_text,platform,model_version,date,time,country,language,logged_in,repetition,brand_mentioned,brand_domain_cited,recommended,accuracy_claims_total,accuracy_claims_correct,competitors_mentioned,notes
+R001,v1.0,P01,decision,"",ChatGPT,,2026-01-01,09:00,US,en,yes,1,0,NA,0,0,0,,
