@@ -1,0 +1,29 @@
+<!-- Resource hints snippet — paste early in <head>, then DELETE every line
+     your page does not need. Rules:
+     * preconnect: max ~2-3 origins used in the first seconds;
+       add crossorigin for font origins (fonts are fetched in CORS mode).
+     * preload: only the LCP image and ONE critical font file, with exact
+       as/type (+ imagesrcset/imagesizes for responsive images). A wrong
+       preload steals bandwidth from the LCP element.
+     * dns-prefetch: cheap fallback for later third parties.
+     * Never preload what the browser discovers just as fast in the HTML.
+     Replace example.com / paths with your real origins and files. -->
+
+<!-- Fonts (only if self-hosting is impossible) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- LCP hero image (only if not already the first thing in <body>) -->
+<link rel="preload" as="image" href="/img/hero-1200.webp" type="image/webp"
+      imagesrcset="/img/hero-640.webp 640w, /img/hero-1200.webp 1200w"
+      imagesizes="(max-width: 640px) 100vw, 1200px" fetchpriority="high">
+
+<!-- One critical font file (self-hosted, subset, woff2) -->
+<link rel="preload" as="font" href="/fonts/brand-subset.woff2" type="font/woff2" crossorigin>
+
+<!-- Later third parties: DNS only, no connection cost up front -->
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+<!-- Async full stylesheet with noscript fallback -->
+<link rel="preload" as="style" href="/css/site.css" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/css/site.css"></noscript>

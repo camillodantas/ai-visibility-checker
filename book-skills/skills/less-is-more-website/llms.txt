@@ -1,0 +1,16 @@
+# Example Site
+
+> One-line summary of what this site is and who it serves. Replace with
+> your real summary; keep it factual — this file is a map, not an ad.
+
+Companion snippet for "Less Is More: The Bare-Bones Website" by Camillo
+Dantas. Place at the site root as /llms.txt. It supplements readable
+semantic HTML; it does not replace it and promises no ranking or citation.
+
+## Core pages
+- [Home](https://example.com/): what the site offers, in one page.
+- [Guide](https://example.com/guide/): the full performance guide.
+- [Contact](https://example.com/contact/): how to reach a human.
+
+## Optional
+- [Sitemap](https://example.com/sitemap.xml): every indexable URL.
