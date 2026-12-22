@@ -2,8 +2,7 @@
 
 **Book + AI Agent Skill:** this repository is the companion to *E-E-A-T for
 Authors and Writers* (AI Visibility Series Vol. 24) by Camillo Dantas —
-Experience, Expertise, Authoritativeness and Trust for health, finance, law
-and every YMYL topic. Read the book, execute with your agent, and measure.
+Bylines, author pages, review and trust Google and AI can verify. Read the book, execute with your agent, and measure.
 Method and measurement, with no guarantee of ranking, citation or revenue.
 
 ## What is inside

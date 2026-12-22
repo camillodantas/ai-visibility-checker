@@ -8,8 +8,8 @@ license: MIT
 
 # E-E-A-T for Authors and Writers — the trust standard, executed
 
-Companion skill to *E-E-A-T for Authors and Writers: Experience, Expertise,
-Authoritativeness and Trust for health, finance, law and every YMYL topic*
+Companion skill to *E-E-A-T for Authors and Writers: Bylines, Author
+Pages, Review and Trust Google and AI Can Verify*
 (AI Visibility Series Vol. 24), by Camillo Dantas. This skill executes the
 operational procedure. The book carries the full method and judgment.
 
