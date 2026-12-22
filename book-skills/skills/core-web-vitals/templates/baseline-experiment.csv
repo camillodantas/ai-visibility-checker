@@ -1,0 +1,5 @@
+row_type,date,template,url,form_factor,metric,p75_value,unit,verdict,source,window_days,sessions,pageviews_per_session,viewable_impressions,conversion_rate_pct,revenue_per_session,hypothesis,change_shipped,ship_date,read_date,guardrail_result,notes
+baseline,,,,,LCP,,s,,CrUX/Search Console/RUM,28,,,,,,,,,,,Good <=2.5s at p75; mobile and desktop separately
+baseline,,,,,INP,,ms,,CrUX/Search Console/RUM,28,,,,,,,,,,,Good <=200ms at p75; INP replaced FID 2024-03-12
+baseline,,,,,CLS,,score,,CrUX/Search Console/RUM,28,,,,,,,,,,,Good <=0.1 at p75; pass requires all three good
+experiment,,,,,CLS,,score,,CrUX/Search Console/RUM,28,,,,,,Example: reserving ad-slot height cuts CLS without hurting viewability,,,,,One change set per experiment; label RUM reads as RUM; watch revenue/session guardrail

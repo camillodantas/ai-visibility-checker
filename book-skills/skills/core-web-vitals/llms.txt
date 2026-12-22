@@ -1,0 +1,18 @@
+# Core Web Vitals That Pay — companion skill
+
+> BOOK + AI AGENT SKILL. Companion agent skill to "Core Web Vitals That Pay"
+> by Camillo Dantas (AI Visibility Series): measure, diagnose and fix LCP,
+> INP and CLS in the field at p75, protect monetization and AI-citation
+> readability, prove results with a baseline/experiment ledger. No skill
+> promises ranking, citation, traffic or revenue.
+
+## Skill
+
+- [Core Web Vitals skill](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/core-web-vitals/SKILL.md): the P75 Method — thresholds, per-metric diagnosis, ad-slot CLS, LCP element discipline, INP long tasks, raw-HTML readability, experiment protocol.
+- [Checklist](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/core-web-vitals/CHECKLIST.md): per-template pre-ship checklist.
+- [Baseline/experiment ledger](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/core-web-vitals/templates/baseline-experiment.csv): field p75 + money columns.
+- [Report template](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/core-web-vitals/templates/report-template.md): evidence-labeled reporting.
+
+## Author
+
+- Camillo Dantas, SEO for AI (GEO) specialist: https://camillodantas.com
