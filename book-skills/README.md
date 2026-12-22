@@ -12,8 +12,8 @@ Each book in the series ships with a skill in this repository, so the method you
 | 02 | *AI Search Visibility Audit* | `skills/ai-search-visibility-audit/` | In production |
 | 16 | *AI Visibility for SaaS* | `skills/ai-visibility-for-saas/` | In production |
 | 03 | *LLM Seeding & Query Fan-Out* | `skills/llm-seeding/` | In production |
-| 14 | *Who AI Thinks You Are* | `skills/who-ai-thinks-you-are/` | In production |
-| 13 | *Be the Source* | `skills/be-the-source/` | In production |
+| 14 | *Who AI Thinks You Are* | [`skills/who-ai-thinks-you-are/`](skills/who-ai-thinks-you-are/SKILL.md) | Available |
+| 13 | *Be the Source* | [`skills/be-the-source/`](skills/be-the-source/SKILL.md) | Available |
 
 ## How to use
 
