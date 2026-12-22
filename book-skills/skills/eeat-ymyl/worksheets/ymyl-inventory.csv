@@ -1,0 +1,4 @@
+url,vertical,tier,jurisdiction,author,author_credentials_source,reviewer,reviewer_credentials_source,published_date,last_reviewed_date,review_expires_date,primary_sources_cited,disclaimer_present,corrections_route_visible,traffic_weight,owner,status,notes
+https://example.com/health/example-condition,health,T2,US,,,,,,,,,,,,,,
+https://example.com/finance/example-tax-guide,finance,T1,BR,,,,,,,,,,,,,,
+https://example.com/law/example-contract-guide,law,T2,PT,,,,,,,,,,,,,,

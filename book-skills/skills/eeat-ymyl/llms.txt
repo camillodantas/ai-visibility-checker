@@ -1,0 +1,8 @@
+# E-E-A-T for YMYL — companion skill (BOOK + AI AGENT SKILL)
+> Companion skill to "E-E-A-T for YMYL: Health, Finance and Law — Editorial Authority Where Trust Decides" (AI Visibility Series Vol. 25) by Camillo Dantas. Executes E-E-A-T as an editorial operating system for YMYL (health, finance, law) content: inventory, risk tiers, named author + independent credentialed reviewer, publication gate, review expiry.
+- SKILL.md: tiers T1/T2/T3, procedure, hard rules (no invented credentials, no advice, no ranking/citation promises), output contract.
+- worksheets/ymyl-inventory.csv, worksheets/risk-register.csv, worksheets/review-expiry.csv
+- checklists/ymyl-publishing-gate.md, checklists/review-expiry-audit.md
+- templates/reviewer-brief.md, templates/editorial-policy.md, templates/corrections-and-disclaimers.md
+- errata.md, LICENSE (MIT)
+Author: Camillo Dantas, SEO for AI, creator of Citation Share.
