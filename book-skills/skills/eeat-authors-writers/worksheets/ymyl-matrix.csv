@@ -1,0 +1,8 @@
+topic_area,example_topics,harm_if_wrong,ymyl_risk,required_author_standard,required_reviewer,review_cadence,notes
+Health,"diagnosis, treatment, dosage, mental health",physical or mental injury,high,licensed/qualified professional in the field,named qualified reviewer if author is not qualified,monthly,Never publish dosage/treatment guidance without qualified review
+Finance,"investing, taxes, loans, insurance",financial loss,high,credentialed or demonstrably experienced professional,named qualified reviewer if author is not qualified,monthly,Disclose affiliations and conflicts
+Law,"contracts, rights, deadlines, liability",legal harm,high,licensed attorney in the jurisdiction,named attorney reviewer if author is not qualified,monthly,Jurisdiction must be stated
+Safety,"electrical, structural, child safety",physical injury,high,qualified professional,named qualified reviewer,monthly,
+Purchases,"product reviews, comparisons",money wasted,medium,first-hand testing shown,editor review,quarterly,Disclose samples/affiliates
+Career/Education,"job advice, courses",opportunity cost,medium,experienced practitioner,editor review,quarterly,
+General interest,"entertainment, hobbies",low,low,identifiable author with byline,none required,quarterly,Byline + author page still required

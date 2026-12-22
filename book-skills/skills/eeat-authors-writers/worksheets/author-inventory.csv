@@ -1,0 +1,3 @@
+author_name_as_published,real_name_confirmed,role,topics_written,credential_claims,credential_sources,author_page_url,photo_status,profile_links_sameas,status,verification,notes
+EXAMPLE - Jane Doe,yes,Staff writer,"personal finance, budgeting","CFP certificate 2019","certifying body registry URL",https://example.com/authors/jane-doe,professional photo on page,"LinkedIn URL; association directory URL",active,verified,Replace this example row
+,,,,,,,,,,,,

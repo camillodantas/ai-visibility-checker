@@ -1,0 +1,2 @@
+url,topic,ymyl_risk,byline_present,byline_links_to_author_page,author_qualified_for_risk,reviewer_named,review_date,publish_date_visible,last_reviewed_visible,claims_sourced,firsthand_experience_shown,schema_truthful,defect_codes,fix_owner,fix_due_date,status
+https://example.com/article,retirement taxes,high,yes,yes,no,no,,yes,no,partial,no,yes,UNQUALIFIED-YMYL;NO-REVIEWER,,,open

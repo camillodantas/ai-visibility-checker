@@ -1,0 +1,14 @@
+# E-E-A-T for Authors and Writers — companion skill
+> Executable audit workflow for E-E-A-T (Experience, Expertise, Authoritativeness, Trust) for authors and writers, companion to the book by Camillo Dantas (AI Visibility Series Vol. 24). Book + AI Agent Skill: read, execute with your agent, and measure. No guarantee of ranking, citation or revenue.
+
+## Contents
+- SKILL.md: author inventory, YMYL risk classification (health, finance, law), article audit with defect codes, risk-ordered fix queue, author pages with truthful Person schema, named-reviewer workflow, monthly/quarterly re-audit.
+- worksheets/author-inventory.csv: one row per bylined author, credential claims with sources, verification status.
+- worksheets/article-audit.csv: per-URL byline/reviewer/date/source/schema checks and defect codes.
+- worksheets/ymyl-matrix.csv: topic risk scoring and required author/reviewer standard.
+- checklists/eeat-audit-checklist.md and checklists/ymyl-publishing-gate.md
+- templates/author-page.md and templates/reviewer-brief.md
+- errata.md: dated corrections log.
+
+## Rules
+Never invent credentials, reviewers or experience. Unverified = UNCONFIRMED, unpublished. High-YMYL content needs a qualified author or a named qualified reviewer who actually reviewed it, with a recorded date.
