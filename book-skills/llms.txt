@@ -1,9 +1,25 @@
 # AI Visibility Book Skills
 
-> Companion agent skills for the AI Visibility Series books by Camillo Dantas, creator of Citation Share™ and LLM Seeding™. Each skill is an executable SKILL.md an AI agent can run; the matching book carries the full method, data and judgment.
+> Companion agent skills for the AI Visibility Series books by Camillo
+> Dantas, creator of Citation Share™ and LLM Seeding™. Each skill is an
+> executable SKILL.md an AI agent can run, with a checklist, a CSV
+> worksheet and a template; the matching book carries the full method,
+> data and judgment. No skill promises ranking, citation, traffic or
+> revenue.
 
 ## Skills
-- [Citation Share skill](https://github.com/camillodantas/ai-visibility-book-skills/blob/main/skills/citation-share/SKILL.md): measure mention, source citation, recommendation and accuracy of a brand in AI answers, per platform, with denominators and Wilson confidence intervals.
+
+- [Citation Share skill (Vol. 01)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/citation-share/SKILL.md): measure mention, source citation, recommendation and accuracy of a brand in AI answers, per platform, with denominators and Wilson confidence intervals.
+- [AI Search Visibility Audit skill (Vol. 02)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/ai-search-visibility-audit/SKILL.md): eligibility first, then the eight-item checklist, findings as tickets and a 90-day plan in the right order.
+- [LLM Seeding & Query Fan-Out skill (Vol. 03)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/llm-seeding/SKILL.md): map how one buyer question splits into sub-queries, write canonical sentences and standalone answer blocks.
+- [Be the Source skill (Vol. 13)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/be-the-source/SKILL.md): five-property source audit, canonical sentences, corroboration map and editorial operating system.
+- [Who AI Thinks You Are skill (Vol. 14)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/who-ai-thinks-you-are/SKILL.md): audit who AI systems think a person is, log defects, build a validated canonical fact sheet and entity home.
+- [AI Visibility for SaaS skill (Vol. 16)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/ai-visibility-for-saas/SKILL.md): absence check, crawler test, buyer question map, frozen baseline and citable pages for software companies.
+
+## Index
+
+- [Book skills index](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/README.md): all volumes, status and how to use each skill.
 
 ## Author
+
 - Camillo Dantas, SEO for AI (GEO) specialist: https://camillodantas.com

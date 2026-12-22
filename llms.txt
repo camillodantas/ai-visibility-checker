@@ -1,7 +1,23 @@
 # AI Visibility Checker — Citation Rescue OS
 
-> Free checker by Camillo Dantas: can AI crawlers read your site, E-E-A-T verifiability, evidence and fix-first list. No login.
+> Free checker by Camillo Dantas: can AI crawlers read your site, E-E-A-T
+> verifiability, evidence and fix-first list. No login.
 
 ## Key pages
+
 - [Checker](https://checker.camillodantas.com/)
 - [Camillo Dantas](https://camillodantas.com)
+
+## Book skills (AI Visibility Series)
+
+Companion agent skills by Camillo Dantas. Each is an executable SKILL.md
+with checklist, CSV worksheet and template; the books carry the full
+method. No skill promises ranking, citation, traffic or revenue.
+
+- [Book skills index](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/README.md)
+- [Citation Share (Vol. 01)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/citation-share/SKILL.md)
+- [AI Search Visibility Audit (Vol. 02)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/ai-search-visibility-audit/SKILL.md)
+- [LLM Seeding & Query Fan-Out (Vol. 03)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/llm-seeding/SKILL.md)
+- [Be the Source (Vol. 13)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/be-the-source/SKILL.md)
+- [Who AI Thinks You Are (Vol. 14)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/who-ai-thinks-you-are/SKILL.md)
+- [AI Visibility for SaaS (Vol. 16)](https://github.com/camillodantas/ai-visibility-checker/blob/main/book-skills/skills/ai-visibility-for-saas/SKILL.md)

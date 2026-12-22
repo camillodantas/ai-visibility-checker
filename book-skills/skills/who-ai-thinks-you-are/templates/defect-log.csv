@@ -1,0 +1,4 @@
+round_id,date,system,question_id,question,defect_type,what_the_answer_said,canonical_fact,source_url,cited_sources,severity,correction_owner,due_date,status
+R001,,ChatGPT,Q01,,wrong identity,,,,,,,
+R001,,ChatGPT,Q02,,stale,,,,,,,
+R001,,ChatGPT,Q03,,contradiction,,,,,,,

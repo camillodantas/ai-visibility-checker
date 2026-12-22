@@ -1,0 +1,9 @@
+item_id,item,score,evidence_url,evidence_observed,date_checked,buyer_impact,root_layer,fix,owner,due_date,verification_test
+1,Crawler access and readable HTML,not verified,,,,,,,,
+2,Entity consistency,not verified,,,,,,,,
+3,Factual contradictions and dated numbers,not verified,,,,,,,,
+4,Answer pages for buyer questions,not verified,,,,,,,,
+5,Structured data against visible text,not verified,,,,,,,,
+6,E-E-A-T readable proof (author and organization),not verified,,,,,,,,
+7,Third-party corroboration and sources already cited,not verified,,,,,,,,
+8,Baseline measurement and verification,not verified,,,,,,,,
