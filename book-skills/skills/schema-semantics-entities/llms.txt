@@ -1,0 +1,10 @@
+# Schema, Semantics and Entities — companion skill
+> BOOK + AI AGENT SKILL. Companion to the book by Camillo Dantas.
+> Audit schema defects first (schema vs visible, dead FAQ/HowTo types,
+> self-serving reviews), then fix the entity graph (stable @id, sameAs, JSON-LD)
+> with templates, a type-by-niche matrix and a validation checklist.
+> No invented facts; no promise of ranking, citation or revenue.
+- SKILL.md: executable agent instructions
+- templates/: JSON-LD templates
+- matriz-tipos-nicho.csv: type x niche worksheet
+- checklists/validacao-schema.md: validation checklist

@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Example Company",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://example.com/logo.png"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/example",
+        "https://www.youtube.com/@example"
+      ],
+      "founder": {
+        "@id": "https://example.com/#person-founder"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://example.com/#person-founder",
+      "name": "Founder Name",
+      "url": "https://example.com/about/",
+      "worksFor": {
+        "@id": "https://example.com/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/example"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Example Company",
+      "publisher": {
+        "@id": "https://example.com/#organization"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
